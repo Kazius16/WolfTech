@@ -1,110 +1,40 @@
 {
- "fecha": "2026-11-23",
- "semana": "2026-11-22",
+ "fecha": "2026-11-30",
+ "semana": "2026-11-29",
  "cuenta": {
-  "no_compite": 4,
-  "sube": 4,
-  "baja": 6,
-  "igual": 1
+  "igual": 2,
+  "baja": 2,
+  "no_compite": 5,
+  "sube": 5
  },
  "resultado": [
-  {
-   "id": "kingston-nv3-1tb-6000mb-s-gen4",
-   "ahora": 719900,
-   "antes": 719900,
-   "accion": "no_compite",
-   "mercado": 629900
-  },
-  {
-   "id": "logitech-volante-timon-g29-ps3-ps4-ps5-pc",
-   "ahora": 1089900,
-   "antes": 1009900,
-   "accion": "sube",
-   "mercado": 1129900
-  },
-  {
-   "id": "logitech-volante-timon-g923-trueforce-ps4-ps5-pc",
-   "ahora": 1229900,
-   "antes": 1199900,
-   "accion": "sube",
-   "mercado": 1269900
-  },
   {
    "id": "logitech-mouse-gamer-usb-g502-hero",
    "ahora": 239900,
    "antes": 239900,
+   "accion": "igual",
+   "mercado": 249900
+  },
+  {
+   "id": "logitech-mouse-gamer-usb-g203-negro",
+   "ahora": 78900,
+   "antes": 87900,
+   "accion": "baja",
+   "mercado": 79900
+  },
+  {
+   "id": "logitech-diadema-gamer-g335-black",
+   "ahora": 229900,
+   "antes": 229900,
    "accion": "no_compite",
-   "mercado": 224900
-  },
-  {
-   "id": "logitech-mouse-inalambrico-g305",
-   "ahora": 149900,
-   "antes": 169900,
-   "accion": "baja",
-   "mercado": 155900
-  },
-  {
-   "id": "logitech-mouse-mx-master-3s",
-   "ahora": 569900,
-   "antes": 569900,
-   "accion": "no_compite",
-   "mercado": 499900
-  },
-  {
-   "id": "lg-monitor-27u411b-b-27-full-hd-144-hz",
-   "ahora": 479900,
-   "antes": 499900,
-   "accion": "baja",
-   "mercado": 499900
-  },
-  {
-   "id": "lenovo-legion-ryzen-9-9955hx3d-rtx-5080-16gb-32gb-ddr5-1tb-16-oled-240hz",
-   "ahora": 18419900,
-   "antes": 15799900,
-   "accion": "sube",
-   "mercado": 18999070
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c200",
-   "ahora": 96900,
-   "antes": 92900,
-   "accion": "sube",
-   "mercado": 99900
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c210-2k",
-   "ahora": 92900,
-   "antes": 99900,
-   "accion": "baja",
-   "mercado": 95900
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c310-exterior-2k",
-   "ahora": 149900,
-   "antes": 159900,
-   "accion": "baja",
-   "mercado": 159900
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c500-exterior-360",
-   "ahora": 179900,
-   "antes": 189900,
-   "accion": "baja",
    "mercado": 189900
   },
   {
-   "id": "tp-link-router-archer-c64-ac1200-4-antenas-dual-band-5-ghz-867mb",
-   "ahora": 129900,
-   "antes": 129900,
-   "accion": "igual",
-   "mercado": 139900
-  },
-  {
-   "id": "tp-link-router-wi-fi-malla-deco-e4-3-pack",
-   "ahora": 379900,
-   "antes": 409900,
-   "accion": "baja",
-   "mercado": 399900
+   "id": "logitech-mouse-mx-master-4-grafito",
+   "ahora": 539900,
+   "antes": 499900,
+   "accion": "sube",
+   "mercado": 559900
   },
   {
    "id": "tp-link-router-ax12-ax1500-dual-band-wi-fi-6",
@@ -112,6 +42,69 @@
    "antes": 159900,
    "accion": "no_compite",
    "mercado": 136900
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c100-fhd",
+   "ahora": 86900,
+   "antes": 83900,
+   "accion": "sube",
+   "mercado": 89900
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c320s-exterior",
+   "ahora": 199900,
+   "antes": 199900,
+   "accion": "no_compite",
+   "mercado": 189900
+  },
+  {
+   "id": "lenovo-legion-ryzen-9-9955hx3d-rtx-5080-16gb-32gb-ddr5-1tb-16-oled-240hz",
+   "ahora": 18419900,
+   "antes": 18419900,
+   "accion": "igual",
+   "mercado": 18999070
+  },
+  {
+   "id": "lenovo-loq-ryzen-7-170-rtx-4050-6gb-16gb-ddr5-512gb-15-6-144hz",
+   "ahora": 4029900,
+   "antes": 4029900,
+   "accion": "no_compite",
+   "mercado": 4020000
+  },
+  {
+   "id": "hp-gamer-victus-fb3019la-ryzen-7-7445hs-ssd-512gb-ram-8gb-rtx3050-6gb-15-6",
+   "ahora": 2989900,
+   "antes": 2889900,
+   "accion": "sube",
+   "mercado": 3089900
+  },
+  {
+   "id": "asus-vivobook-go15-e1504fa-ryzen-3-7320u-ram-8gb-disco-ssd-512gb-pantalla-15-6",
+   "ahora": 1549900,
+   "antes": 1509900,
+   "accion": "sube",
+   "mercado": 1569900
+  },
+  {
+   "id": "lg-monitor-27u411b-b-27-full-hd-144-hz",
+   "ahora": 459900,
+   "antes": 479900,
+   "accion": "baja",
+   "mercado": 469900
+  },
+  {
+   "id": "kingston-nv3-1tb-6000mb-s-gen4",
+   "ahora": 719900,
+   "antes": 719900,
+   "accion": "no_compite",
+   "mercado": 699000
+  },
+  {
+   "id": "crucial-1tb-bx500-sata-3-540-mb-s",
+   "ahora": 639900,
+   "antes": 609900,
+   "accion": "sube",
+   "mercado": 669900
   }
  ]
 }
