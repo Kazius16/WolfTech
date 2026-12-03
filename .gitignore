@@ -11,3 +11,8 @@ videos-crudos/
 _trabajo/
 marketing/**/salida/
 __pycache__/
+
+# material suelto de marca (logos en PNG/JPG, fotos, videos terminados): no va a git
+_material/
+# configuración local de Claude Code
+.claude/settings.local.json
