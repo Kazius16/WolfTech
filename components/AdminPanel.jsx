@@ -128,6 +128,31 @@ export default function AdminPanel() {
           <datalist id="dlProv"><option value="J&amp;L" /><option value="PYPHS" /></datalist>
         </form>
 
+        <h2>Reemplazar una categoría</h2>
+        <p>Quita de una vez todo lo que hay en una categoría (por ejemplo, todos los portátiles) y monta los nuevos. Pega un producto por línea: «Marca; Nombre; Precio» o solo «Nombre Precio». Si no escribes la marca, la página la reconoce del nombre. «Ocultarlos» los quita de la tienda pero se pueden volver a mostrar; «Borrarlos» los elimina con sus fotos. Si pegas el costo del proveedor se le suma el margen; si pegas el precio de venta, queda fijo. Antes de guardar te muestra qué sale y qué entra.</p>
+        <form className="addp repl" id="repl" autoComplete="off">
+          <label>Categoría<select name="categoria" /></label>
+          <label>Los que hay ahora
+            <select name="viejos" defaultValue="ocultar">
+              <option value="ocultar">Ocultarlos</option>
+              <option value="borrar">Borrarlos del todo</option>
+            </select>
+          </label>
+          <label>El precio que pegas es
+            <select name="tipo" defaultValue="costo">
+              <option value="costo">Costo del proveedor</option>
+              <option value="venta">Precio de venta</option>
+            </select>
+          </label>
+          <label>Proveedor<input name="proveedor" list="dlProv" placeholder="J&amp;L, PYPHS u otro" /></label>
+          <label className="repl__txt">Productos nuevos, uno por línea
+            <textarea name="lista" rows={8} spellCheck={false}
+              placeholder={'ASUS; TUF Gaming F15 i5-13420H RTX 3050 16GB 512GB; 3.299.000\nLenovo LOQ 15 Ryzen 7 7435HS RTX 4060 16GB 1TB 4.150.000\nMSI Thin 15 i7 RTX 4050 (sin precio = Consultar)'} />
+          </label>
+          <div className="addp__prev repl__prev" id="replPrev" />
+          <div className="addp__btns"><button className="btn btn--solid btn--sm" type="submit" id="replOk" disabled>Reemplazar</button></div>
+        </form>
+
         <h2>Fotos de productos</h2>
         <p>Busca el producto y toca «Subir foto». Lo ideal es la foto oficial de la marca en PNG sin fondo. La página la reduce sola; no tienes que editarla.</p>
         <div className="photos__tools">
