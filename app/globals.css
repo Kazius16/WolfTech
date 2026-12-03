@@ -197,6 +197,18 @@ a{color:inherit}
 .pd__crumb a:hover{color:#fff}
 .pd__main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);padding:10px var(--pad) 60px;align-items:start}
 .pdp .frame{aspect-ratio:1}
+/* galería de la ficha: se pasa con el dedo en celular, miniaturas abajo */
+.gal{position:relative}
+.gal__track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.gal__track::-webkit-scrollbar{display:none}
+.gal__slide{flex:0 0 100%;scroll-snap-align:start}
+.gal__slide img{opacity:1}
+.gal__n{position:absolute;top:12px;right:14px;font-size:12px;color:#8f8f8f;pointer-events:none}
+.gal__th{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.gal__th button{flex:0 0 64px;height:64px;background:var(--panel);border:1px solid var(--line);padding:0;position:relative;cursor:pointer;transition:border-color .25s}
+.gal__th button:hover{border-color:var(--line-2)}
+.gal__th button.is-on{border-color:var(--azul)}
+.gal__th img{width:100%;height:100%;object-fit:contain;padding:6px}
 .pd__info{position:sticky;top:90px}
 .pd__brand{color:var(--mute);margin-bottom:8px}
 .pd__name{font:200 clamp(54px,7.5vw,128px)/.88 var(--display);letter-spacing:-.05em;margin-left:-.04em}
@@ -676,6 +688,10 @@ a{color:inherit}
 .frame img.frame__img.is-loaded{opacity:1}
 .frame__ph.is-hidden{opacity:0;transition:opacity .45s var(--ease)}
 .no-js .frame img.frame__img{opacity:1}
+/* segunda vista al pasar el mouse: la principal se desvanece y entra la otra */
+.frame img.frame__img2.is-loaded{opacity:0}
+.frame.is-2:hover img.frame__img2.is-loaded{opacity:1}
+.frame.is-2:hover img.frame__img.is-loaded:not(.frame__img2){opacity:0}
 
 /* ============================================================
    BOTÓN FLOTANTE DE WHATSAPP

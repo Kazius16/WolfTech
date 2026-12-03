@@ -9,6 +9,7 @@ import { obtenerCatalogo, obtenerProducto } from '@/lib/datos';
 import { lineaSpecs, nombreCorto, slugCategoria, sugerencias, tablaSpecs } from '@/lib/catalogo';
 import { pesos } from '@/lib/util';
 import Marco from '@/components/Marco';
+import Galeria from '@/components/Galeria';
 import JsonLd from '@/components/JsonLd';
 import BotonesProducto from '@/components/BotonesProducto';
 import Tile from '@/components/Tile';
@@ -54,7 +55,7 @@ export default async function Producto({ params }) {
       {
         '@type': 'Product', '@id': url + '#producto', name: `${p.marca} ${p.nombre}`, sku: p.id, category: p.categoria,
         brand: { '@type': 'Brand', name: p.marca },
-        image: p.foto ? [p.foto.startsWith('/') ? SITIO + p.foto : p.foto] : [SITIO + '/og.jpg'],
+        image: p.foto ? (p.fotos || [p.foto]).map((f) => (f.startsWith('/') ? SITIO + f : f)) : [SITIO + '/og.jpg'],
         description: `${p.marca} ${p.nombre}. ${lineaSpecs(p)}`.trim(),
         ...(p.precio ? {
           offers: {
@@ -89,7 +90,7 @@ export default async function Producto({ params }) {
         <Link className="pd__back" href={urlCat}><IconoFlecha />Ver más {p.categoria.toLowerCase()}</Link>
       </div>
       <div className="pd__main">
-        <div className="curtain"><Marco p={p} prioridad tam="ficha" /></div>
+        <div className="curtain">{p.fotos ? <Galeria p={p} /> : <Marco p={p} prioridad tam="ficha" />}</div>
         <div className="pd__info">
           <p className="pd__brand">{p.marca}</p>
           <h1 className="pd__name"><span className="wipe is-in">{nombreCorto(p)}</span></h1>
