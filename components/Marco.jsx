@@ -1,7 +1,7 @@
 'use client';
 /* Marco del producto: foto real o espacio reservado. Se inclina con el mouse.
-   La foto la optimiza Vercel (next/image): tamaño justo para cada pantalla,
-   formato AVIF/WebP y caché en el CDN. Mientras carga se ve el nombre de la marca
+   La foto se sirve tal cual (WebP de máx. 900 px, ver next.config.mjs) con
+   carga diferida de next/image. Mientras carga se ve el nombre de la marca
    y la foto aparece con un fundido suave.
    Si el producto tiene más vistas (p.fotos), al pasar el mouse se ve la segunda;
    solo se descarga la primera vez que el mouse entra, para no gastar datos. */
