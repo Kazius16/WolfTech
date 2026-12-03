@@ -1,14 +1,38 @@
 'use client';
 /* Panel del administrador (/admin). La lógica vive en lib/admin.js */
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { montarAdmin } from '@/lib/admin';
 import { useTienda } from './Tienda';
 import { RECARGO_LINK } from '@/lib/config';
 
+// pestañas del admin: una por tarea. La clave también va en la dirección (#productos).
+const PESTANAS = [
+  ['cobrar', 'Cobrar'],
+  ['productos', 'Productos'],
+  ['fotos', 'Fotos'],
+  ['listas', 'Listas nuevas'],
+  ['margenes', 'Márgenes'],
+  ['avanzado', 'Avanzado'],
+];
+
 export default function AdminPanel() {
   const root = useRef(null);
   const { toast } = useTienda();
+  const [tab, setTab] = useState('productos');
+  // al abrir, vuelve a la pestaña de la dirección (si la hay)
+  useEffect(() => {
+    const h = location.hash.slice(1);
+    if (PESTANAS.some(([k]) => k === h)) setTab(h);
+  }, []);
+  const ir = (k) => {
+    setTab(k); history.replaceState(null, '', '#' + k);
+    // si ya se bajó en la página, sube hasta las pestañas (no hasta arriba del todo)
+    // (74 px = alto del menú fijo de arriba)
+    const y = root.current.querySelector('.admin__body').getBoundingClientRect().top + window.scrollY - 74;
+    if (window.scrollY > y) window.scrollTo({ top: y });
+  };
+  const ver = (k) => (tab === k ? undefined : true);   // hidden={ver('x')}: las secciones siguen montadas (lib/admin.js las usa)
 
   useEffect(() => {
     document.body.classList.add('is-admin');
@@ -19,8 +43,7 @@ export default function AdminPanel() {
   return (
     <section className="admin is-locked" ref={root} aria-labelledby="adminTitle">
       <h1 id="adminTitle">Administrar catálogo</h1>
-      <p className="admin__lead">Aquí se cambian precios, márgenes, qué productos se ven y sus fotos.</p>
-      <p className="admin__warn">Los cambios que guardes aquí se publican de una vez para todos los clientes.</p>
+      <p className="admin__lead">Lo que guardes aquí se publica de una vez en la tienda.</p>
       <div className="admin__top">
         <Link className="btn btn--ghost btn--sm" href="/">Volver a la tienda</Link>
         <Link className="btn btn--ghost btn--sm" href="/admin/remision">Remisiones</Link>
@@ -37,6 +60,15 @@ export default function AdminPanel() {
       </form>
 
       <div className="admin__body">
+        <nav className="admin__tabs" aria-label="Secciones del admin">
+          {PESTANAS.map(([k, t]) => (
+            <button key={k} type="button" className={tab === k ? 'is-on' : ''} aria-current={tab === k} onClick={() => ir(k)}>
+              {t}{k === 'fotos' ? <span className="admin__n" id="nSinFoto" /> : null}
+            </button>
+          ))}
+        </nav>
+
+        <div className="admin__tab" hidden={ver('cobrar')}>
         <h2>Cobrar con link de pago</h2>
         <p>Cuando ya confirmaste disponibilidad con el proveedor: arma el pedido, crea el link de Bold y mándaselo al cliente por WhatsApp. El cliente paga con tarjeta, PSE o Nequi.</p>
         <form className="addp cobro" id="cobro" autoComplete="off">
@@ -59,7 +91,9 @@ export default function AdminPanel() {
         <div id="cobroOut" />
         <h3 className="admin__h3">Pedidos recientes</h3>
         <ul className="photos" id="pedList" />
+        </div>
 
+        <div className="admin__tab" hidden={ver('listas')}>
         <h2>Subir lista de precios (PDF)</h2>
         <p>Sube el PDF tal como lo manda el proveedor (J&amp;L o PYPHS). La página lo lee, te muestra qué cambió y tú decides. Los productos nuevos entran ocultos hasta que marques cuáles publicar.</p>
         <label className="drop" id="drop">
@@ -68,8 +102,35 @@ export default function AdminPanel() {
         </label>
         <div id="impOut" />
 
-        <h2>Editar producto</h2>
-        <p>Busca cualquier producto. «Editar» abre todos sus datos; «Ocultar» lo quita de la tienda sin borrarlo; «Borrar» lo elimina de la lista (toca dos veces para confirmar). Para volver a poner uno oculto en la tienda: «Ver ocultos» y luego «Mostrar».</p>
+        <h2>Reemplazar una categoría</h2>
+        <p>Quita de una vez todo lo que hay en una categoría (por ejemplo, todos los portátiles) y monta los nuevos. Pega un producto por línea: «Marca; Nombre; Precio» o solo «Nombre Precio». Si no escribes la marca, la página la reconoce del nombre. «Ocultarlos» los quita de la tienda pero se pueden volver a mostrar; «Borrarlos» los elimina con sus fotos. Si pegas el costo del proveedor se le suma el margen; si pegas el precio de venta, queda fijo. Antes de guardar te muestra qué sale y qué entra.</p>
+        <form className="addp repl" id="repl" autoComplete="off">
+          <label>Categoría<select name="categoria" /></label>
+          <label>Los que hay ahora
+            <select name="viejos" defaultValue="ocultar">
+              <option value="ocultar">Ocultarlos</option>
+              <option value="borrar">Borrarlos del todo</option>
+            </select>
+          </label>
+          <label>El precio que pegas es
+            <select name="tipo" defaultValue="costo">
+              <option value="costo">Costo del proveedor</option>
+              <option value="venta">Precio de venta</option>
+            </select>
+          </label>
+          <label>Proveedor<input name="proveedor" list="dlProv" placeholder="J&amp;L, PYPHS u otro" /></label>
+          <label className="repl__txt">Productos nuevos, uno por línea
+            <textarea name="lista" rows={8} spellCheck={false}
+              placeholder={'ASUS; TUF Gaming F15 i5-13420H RTX 3050 16GB 512GB; 3.299.000\nLenovo LOQ 15 Ryzen 7 7435HS RTX 4060 16GB 1TB 4.150.000\nMSI Thin 15 i7 RTX 4050 (sin precio = Consultar)'} />
+          </label>
+          <div className="addp__prev repl__prev" id="replPrev" />
+          <div className="addp__btns"><button className="btn btn--solid btn--sm" type="submit" id="replOk" disabled>Reemplazar</button></div>
+        </form>
+        </div>
+
+        <div className="admin__tab" hidden={ver('productos')}>
+        <h2>Buscar y editar</h2>
+        <p>Escribe el nombre. «Ocultar» lo quita de la tienda sin borrarlo; «Borrar» lo elimina (toca dos veces).</p>
         {/* acceso directo a los ocultos: lo llena pintarEditar() en lib/admin.js */}
         <p className="edp__ocultos" id="edOcultos" hidden />
         <div className="photos__tools">
@@ -107,8 +168,9 @@ export default function AdminPanel() {
         </form>
         <ul className="photos" id="edList" />
 
-        <h2>Agregar producto</h2>
-        <p>Para productos que no vienen en los PDF o que quieres montar ya. Quedan en la lista igual que los demás.</p>
+        <details className="admin__mas">
+        <summary className="btn btn--solid btn--sm">+ Agregar producto</summary>
+        <p>Para productos que no vienen en los PDF o que quieres montar ya.</p>
         <form className="addp" id="addp" autoComplete="off">
           <label>Categoría<select name="categoria" required /></label>
           <label>Marca<input name="marca" list="dlMarcas" required placeholder="ASUS, MSI, Redragon…" /></label>
@@ -129,32 +191,10 @@ export default function AdminPanel() {
           <datalist id="dlMarcas" />
           <datalist id="dlProv"><option value="J&amp;L" /><option value="PYPHS" /></datalist>
         </form>
+        </details>
+        </div>
 
-        <h2>Reemplazar una categoría</h2>
-        <p>Quita de una vez todo lo que hay en una categoría (por ejemplo, todos los portátiles) y monta los nuevos. Pega un producto por línea: «Marca; Nombre; Precio» o solo «Nombre Precio». Si no escribes la marca, la página la reconoce del nombre. «Ocultarlos» los quita de la tienda pero se pueden volver a mostrar; «Borrarlos» los elimina con sus fotos. Si pegas el costo del proveedor se le suma el margen; si pegas el precio de venta, queda fijo. Antes de guardar te muestra qué sale y qué entra.</p>
-        <form className="addp repl" id="repl" autoComplete="off">
-          <label>Categoría<select name="categoria" /></label>
-          <label>Los que hay ahora
-            <select name="viejos" defaultValue="ocultar">
-              <option value="ocultar">Ocultarlos</option>
-              <option value="borrar">Borrarlos del todo</option>
-            </select>
-          </label>
-          <label>El precio que pegas es
-            <select name="tipo" defaultValue="costo">
-              <option value="costo">Costo del proveedor</option>
-              <option value="venta">Precio de venta</option>
-            </select>
-          </label>
-          <label>Proveedor<input name="proveedor" list="dlProv" placeholder="J&amp;L, PYPHS u otro" /></label>
-          <label className="repl__txt">Productos nuevos, uno por línea
-            <textarea name="lista" rows={8} spellCheck={false}
-              placeholder={'ASUS; TUF Gaming F15 i5-13420H RTX 3050 16GB 512GB; 3.299.000\nLenovo LOQ 15 Ryzen 7 7435HS RTX 4060 16GB 1TB 4.150.000\nMSI Thin 15 i7 RTX 4050 (sin precio = Consultar)'} />
-          </label>
-          <div className="addp__prev repl__prev" id="replPrev" />
-          <div className="addp__btns"><button className="btn btn--solid btn--sm" type="submit" id="replOk" disabled>Reemplazar</button></div>
-        </form>
-
+        <div className="admin__tab" hidden={ver('fotos')}>
         <h2>Fotos de productos</h2>
         <p>Busca el producto y toca «Subir foto». Lo ideal es la foto oficial de la marca en PNG sin fondo. La página la reduce sola; no tienes que editarla.</p>
         <div className="photos__tools">
@@ -165,7 +205,9 @@ export default function AdminPanel() {
         </div>
         <ul className="photos" id="photos" />
         <p className="photos__use" id="phUse" />
+        </div>
 
+        <div className="admin__tab" hidden={ver('margenes')}>
         <h2>Margen por categoría</h2>
         <p>Si una categoría queda vacía, usa el margen base.</p>
         <div className="margins" id="margins" />
@@ -190,11 +232,16 @@ export default function AdminPanel() {
         <div className="escala escala--mer">
           <label className="escala__min">Quedar por debajo del más barato<input id="merDesc" type="number" min="0" max="20" step="0.5" />%</label>
           <label className="escala__min">Piso: ganar mínimo sobre el costo<input id="merPiso" type="number" min="5" max="60" step="0.5" />%</label>
-          <p className="escala__ayuda">También respeta la ganancia mínima por producto de arriba. Los porcentajes se guardan con «Guardar y publicar».</p>
+          <p className="escala__ayuda">También respeta la ganancia mínima por producto de arriba.</p>
           <details><summary id="merT">Últimos cambios del robot</summary><ul className="mer" id="merLista" /></details>
         </div>
+        {/* guarda márgenes, escala y robot: usa el mismo botón de la pestaña Avanzado */}
+        <div className="admin__btns"><button className="btn btn--solid btn--sm" type="button" onClick={() => document.getElementById('aSave')?.click()}>Guardar márgenes</button></div>
+        </div>
 
-        <h2>Lista de productos</h2>
+        <div className="admin__tab" hidden={ver('avanzado')}>
+        <h2>Lista completa</h2>
+        <p>Para cambios grandes a mano. Si no estás seguro, usa las otras pestañas.</p>
         <p>Una línea por producto: <span className="mono">categoría;marca;nombre;costo;estado;proveedor;ref;venta</span>. Costo en pesos sin puntos (0 = «Consultar»). «venta» es opcional: si la pones, ese es el precio al público y se ignora el margen. Estados: disponible, transito, destacado u oculto. La última columna (ref) es como aparece el producto en el PDF del proveedor: no la cambies, con ella se cruzan las listas nuevas.</p>
         <textarea id="adminList" spellCheck="false" aria-label="Lista de productos" />
         <div className="admin__btns">
@@ -208,6 +255,7 @@ export default function AdminPanel() {
           <section><h3 id="dNewT">Nuevos</h3><ul id="dNew" /></section>
           <section><h3 id="dGoneT">Ya no están</h3><ul id="dGone" /></section>
           <section><h3 id="dPriceT">Cambian de precio</h3><ul id="dPrice" /></section>
+        </div>
         </div>
       </div>
     </section>
