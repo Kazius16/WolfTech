@@ -69,7 +69,9 @@ export default function AdminPanel() {
         <div id="impOut" />
 
         <h2>Editar producto</h2>
-        <p>Busca cualquier producto. «Editar» abre todos sus datos; «Ocultar» lo quita de la tienda sin borrarlo (lo puedes volver a mostrar); «Borrar» lo elimina de la lista (toca dos veces para confirmar).</p>
+        <p>Busca cualquier producto. «Editar» abre todos sus datos; «Ocultar» lo quita de la tienda sin borrarlo; «Borrar» lo elimina de la lista (toca dos veces para confirmar). Para volver a poner uno oculto en la tienda: «Ver ocultos» y luego «Mostrar».</p>
+        {/* acceso directo a los ocultos: lo llena pintarEditar() en lib/admin.js */}
+        <p className="edp__ocultos" id="edOcultos" hidden />
         <div className="photos__tools">
           <input id="edQ" type="search" placeholder="Buscar: G203, 9800X3D, Cyborg…" aria-label="Buscar producto para editar" />
           <select id="edF" aria-label="Filtrar por estado" defaultValue="todos">

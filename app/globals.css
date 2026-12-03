@@ -856,3 +856,7 @@ body:has(.sum__bar.is-on) .wa-flot{bottom:84px}
   #remPrint .rd__tabla th,#remPrint .rd__tabla td{display:table-cell;padding:10px 8px}
   #remPrint .rd__marca span{display:block}
 }
+
+/* admin: productos ocultos */
+.edp__ocultos{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid var(--line-2);padding:10px 14px;margin:0 0 14px;color:#cfcfcf}
+.photos li.is-oculto .photos__th,.photos li.is-oculto .photos__n{opacity:.5}
