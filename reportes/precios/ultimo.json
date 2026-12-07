@@ -1,7 +1,7 @@
 {
- "fecha": "2026-11-30",
+ "fecha": "2026-12-07",
  "nota": "Precios públicos de wolftech.com.co (sin costos). Lo usa la revisión semanal de precios.",
- "total": 593,
+ "total": 579,
  "productos": [
   {
    "id": "antec-vcx100m-rgb-elite",
@@ -824,7 +824,7 @@
    "categoria": "Procesadores",
    "marca": "AMD",
    "nombre": "Ryzen 5 7600X",
-   "estado": "destacado",
+   "estado": "disponible",
    "precio": 859900
   },
   {
@@ -1228,14 +1228,6 @@
    "precio": 1029900
   },
   {
-   "id": "msi-cyborg-15-i5-13420h-rtx-5050-8gb-16gb-ddr5-512gb-15-6-144hz",
-   "categoria": "Portátiles",
-   "marca": "MSI",
-   "nombre": "Cyborg 15 · i5-13420H · RTX 5050 8GB · 16GB DDR5 · 512GB · 15.6\" 144Hz",
-   "estado": "destacado",
-   "precio": 4039900
-  },
-  {
    "id": "skynix-1tb-gen4-nuevo-sin-caja",
    "categoria": "Almacenamiento",
    "marca": "Skynix",
@@ -1249,7 +1241,7 @@
    "marca": "Kingston",
    "nombre": "NV3 1TB 6000MB/s GEN4",
    "estado": "disponible",
-   "precio": 719900
+   "precio": 869900
   },
   {
    "id": "samsung-2tb-7000-mb-s-gen4-sin-caja",
@@ -1266,158 +1258,6 @@
    "nombre": "E100 2TB 5000MB/s GEN4",
    "estado": "disponible",
    "precio": 1209900
-  },
-  {
-   "id": "msi-cyborg-15-core-5-210h-rtx-5060-8gb-16gb-ddr5-512gb-15-6-144hz",
-   "categoria": "Portátiles",
-   "marca": "MSI",
-   "nombre": "Cyborg 15 · Core 5 210H · RTX 5060 8GB · 16GB DDR5 · 512GB · 15.6\" 144Hz",
-   "estado": "disponible",
-   "precio": 4459900
-  },
-  {
-   "id": "msi-cyborg-15-core-5-210h-rtx-5060-8gb-16gb-ddr5-1tb-15-6-144hz",
-   "categoria": "Portátiles",
-   "marca": "MSI",
-   "nombre": "Cyborg 15 · Core 5 210H · RTX 5060 8GB · 16GB DDR5 · 1TB · 15.6\" 144Hz",
-   "estado": "disponible",
-   "precio": 4679900
-  },
-  {
-   "id": "msi-cyborg-15-core-7-240h-rtx-5060-8gb-16gb-ddr5-512gb-15-6-144hz",
-   "categoria": "Portátiles",
-   "marca": "MSI",
-   "nombre": "Cyborg 15 · Core 7 240H · RTX 5060 8GB · 16GB DDR5 · 512GB · 15.6\" 144Hz",
-   "estado": "disponible",
-   "precio": 4889900
-  },
-  {
-   "id": "msi-cyborg-15-core-7-240h-rtx-5060-8gb-16gb-ddr5-1tb-15-6-144hz",
-   "categoria": "Portátiles",
-   "marca": "MSI",
-   "nombre": "Cyborg 15 · Core 7 240H · RTX 5060 8GB · 16GB DDR5 · 1TB · 15.6\" 144Hz",
-   "estado": "disponible",
-   "precio": 5109900
-  },
-  {
-   "id": "msi-crosshair-16-hx-i7-14650hx-rtx-5070-8gb-16gb-ddr5-512gb-16-qhd-240hz",
-   "categoria": "Portátiles",
-   "marca": "MSI",
-   "nombre": "Crosshair 16 HX · i7-14650HX · RTX 5070 8GB · 16GB DDR5 · 512GB · 16\" QHD+ 240Hz",
-   "estado": "disponible",
-   "precio": 5989900
-  },
-  {
-   "id": "msi-crosshair-16-hx-i7-14650hx-rtx-5070-8gb-16gb-ddr5-1tb-16-qhd-240hz",
-   "categoria": "Portátiles",
-   "marca": "MSI",
-   "nombre": "Crosshair 16 HX · i7-14650HX · RTX 5070 8GB · 16GB DDR5 · 1TB · 16\" QHD+ 240Hz",
-   "estado": "disponible",
-   "precio": 6209900
-  },
-  {
-   "id": "msi-crosshair-16-hx-i9-14900hx-rtx-5070-8gb-16gb-ddr5-512gb-16-qhd-240hz",
-   "categoria": "Portátiles",
-   "marca": "MSI",
-   "nombre": "Crosshair 16 HX · i9-14900HX · RTX 5070 8GB · 16GB DDR5 · 512GB · 16\" QHD+ 240Hz",
-   "estado": "disponible",
-   "precio": 6639900
-  },
-  {
-   "id": "msi-crosshair-16-hx-i9-14900hx-rtx-5070-8gb-16gb-ddr5-1tb-16-qhd-240hz",
-   "categoria": "Portátiles",
-   "marca": "MSI",
-   "nombre": "Crosshair 16 HX · i9-14900HX · RTX 5070 8GB · 16GB DDR5 · 1TB · 16\" QHD+ 240Hz",
-   "estado": "disponible",
-   "precio": 6859900
-  },
-  {
-   "id": "msi-raider-core-ultra-9-290hx-rtx-5080-16gb-32gb-ddr5-1tb-16-2k-oled-240hz",
-   "categoria": "Portátiles",
-   "marca": "MSI",
-   "nombre": "Raider · Core Ultra 9 290HX · RTX 5080 16GB · 32GB DDR5 · 1TB · 16\" 2K OLED 240Hz",
-   "estado": "disponible",
-   "precio": 12529900
-  },
-  {
-   "id": "lenovo-ideapad-ryzen-5-7520u-16gb-ddr5-512gb-15-6-fhd",
-   "categoria": "Portátiles",
-   "marca": "Lenovo",
-   "nombre": "IdeaPad · Ryzen 5 7520U · 16GB DDR5 · 512GB · 15.6\" FHD",
-   "estado": "disponible",
-   "precio": 1849900
-  },
-  {
-   "id": "lenovo-loq-ryzen-7-170-rtx-4050-6gb-16gb-ddr5-512gb-15-6-144hz",
-   "categoria": "Portátiles",
-   "marca": "Lenovo",
-   "nombre": "LOQ · Ryzen 7 170 · RTX 4050 6GB · 16GB DDR5 · 512GB · 15.6\" 144Hz",
-   "estado": "disponible",
-   "precio": 4029900
-  },
-  {
-   "id": "lenovo-loq-ryzen-7-170-rtx-4050-6gb-16gb-ddr5-1tb-15-6-144hz",
-   "categoria": "Portátiles",
-   "marca": "Lenovo",
-   "nombre": "LOQ · Ryzen 7 170 · RTX 4050 6GB · 16GB DDR5 · 1TB · 15.6\" 144Hz",
-   "estado": "disponible",
-   "precio": 4249900
-  },
-  {
-   "id": "lenovo-legion-ryzen-9-9955hx3d-rtx-5080-16gb-32gb-ddr5-1tb-16-oled-240hz",
-   "categoria": "Portátiles",
-   "marca": "Lenovo",
-   "nombre": "Legion · Ryzen 9 9955HX3D · RTX 5080 16GB · 32GB DDR5 · 1TB · 16\" OLED 240Hz",
-   "estado": "disponible",
-   "precio": 18419900
-  },
-  {
-   "id": "lenovo-legion-ryzen-9-9955hx3d-rtx-5080-16gb-64gb-ddr5-2tb-16-oled-240hz",
-   "categoria": "Portátiles",
-   "marca": "Lenovo",
-   "nombre": "Legion · Ryzen 9 9955HX3D · RTX 5080 16GB · 64GB DDR5 · 2TB · 16\" OLED 240Hz",
-   "estado": "disponible",
-   "precio": 17429900
-  },
-  {
-   "id": "dell-inspiron-ryzen-7-7730u-16gb-ddr4-512gb-15-6-fhd-tactil",
-   "categoria": "Portátiles",
-   "marca": "Dell",
-   "nombre": "Inspiron · Ryzen 7 7730U · 16GB DDR4 · 512GB · 15.6\" FHD táctil",
-   "estado": "disponible",
-   "precio": 2159900
-  },
-  {
-   "id": "acer-nitro-v15-core-5-210h-rtx-4050-6gb-16gb-ddr5-512gb-15-6-165hz",
-   "categoria": "Portátiles",
-   "marca": "Acer",
-   "nombre": "Nitro V15 · Core 5 210H · RTX 4050 6GB · 16GB DDR5 · 512GB · 15.6\" 165Hz",
-   "estado": "disponible",
-   "precio": 3699900
-  },
-  {
-   "id": "acer-nitro-v15-core-5-210h-rtx-4050-6gb-24gb-ddr5-512gb-15-6-165hz",
-   "categoria": "Portátiles",
-   "marca": "Acer",
-   "nombre": "Nitro V15 · Core 5 210H · RTX 4050 6GB · 24GB DDR5 · 512GB · 15.6\" 165Hz",
-   "estado": "disponible",
-   "precio": 3979900
-  },
-  {
-   "id": "gigabyte-gaming-a16-i7-13620h-rtx-5060-8gb-16gb-ddr5-1tb-16-144hz",
-   "categoria": "Portátiles",
-   "marca": "Gigabyte",
-   "nombre": "Gaming A16 · i7-13620H · RTX 5060 8GB · 16GB DDR5 · 1TB · 16\" 144Hz",
-   "estado": "disponible",
-   "precio": 4899900
-  },
-  {
-   "id": "hp-omen-16-core-ultra-9-285h-rtx-5070-8gb-16gb-ddr5-1tb-16-wqxga-240hz",
-   "categoria": "Portátiles",
-   "marca": "HP",
-   "nombre": "Omen 16 · Core Ultra 9 285H · RTX 5070 8GB · 16GB DDR5 · 1TB · 16\" WQXGA 240Hz",
-   "estado": "disponible",
-   "precio": 7839900
   },
   {
    "id": "logitech-apuntador-r400",
@@ -2177,7 +2017,7 @@
    "marca": "Logitech",
    "nombre": "Volante Timón G29 PS3 PS4 PS5 PC",
    "estado": "disponible",
-   "precio": 1089900
+   "precio": 1009900
   },
   {
    "id": "logitech-volante-g920-xbox-pc",
@@ -2588,62 +2428,6 @@
    "precio": 56900
   },
   {
-   "id": "apple-neo-a18-pro-8gb-256gb-13",
-   "categoria": "Portátiles",
-   "marca": "Apple",
-   "nombre": "Neo A18 Pro 8GB 256GB 13\"",
-   "estado": "disponible",
-   "precio": 2939900
-  },
-  {
-   "id": "asus-vivobook-go15-e1504fa-ryzen-3-7320u-ram-8gb-disco-ssd-512gb-pantalla-15-6",
-   "categoria": "Portátiles",
-   "marca": "Asus",
-   "nombre": "Vivobook GO15 E1504FA Ryzen 3 7320U RAM 8GB Disco SSD 512GB Pantalla 15,6",
-   "estado": "disponible",
-   "precio": 1549900
-  },
-  {
-   "id": "hp-gamer-victus-fb3019la-ryzen-7-7445hs-ssd-512gb-ram-8gb-rtx3050-6gb-15-6",
-   "categoria": "Portátiles",
-   "marca": "HP",
-   "nombre": "Gamer Victus FB3019LA Ryzen 7 7445HS SSD 512GB RAM 8GB RTX3050 6GB 15,6\"",
-   "estado": "disponible",
-   "precio": 2989900
-  },
-  {
-   "id": "lenovo-ideapad-slim-315iru8-intel-ci3-1315u-ram-8gb-ssd-512gb-15-6",
-   "categoria": "Portátiles",
-   "marca": "Lenovo",
-   "nombre": "Ideapad Slim 315IRU8 Intel CI3 1315U RAM 8GB SSD 512GB 15.6",
-   "estado": "disponible",
-   "precio": 1559900
-  },
-  {
-   "id": "lenovo-v15-g4-intel-core-i5-13420h-ram-8gb-ssd-512gb-14",
-   "categoria": "Portátiles",
-   "marca": "Lenovo",
-   "nombre": "V15 G4 Intel Core I5 13420H RAM 8GB SSD 512GB 14\"",
-   "estado": "disponible",
-   "precio": 1859900
-  },
-  {
-   "id": "dell-inspiron-3530-core-i5-1334u-ram-8gb-ssd-512gb-15-6",
-   "categoria": "Portátiles",
-   "marca": "Dell",
-   "nombre": "Inspiron 3530 Core I5 1334U RAM 8GB SSD 512GB 15,6\"",
-   "estado": "disponible",
-   "precio": 1749900
-  },
-  {
-   "id": "acer-al16-53p-core-ultra-5-115u-16gb-ddr5-ssd-512gb-16-wuxga-windows-11-pro",
-   "categoria": "Portátiles",
-   "marca": "Acer",
-   "nombre": "AL16-53P Core Ultra 5 115U 16GB DDR5 SSD 512GB 16\" Wuxga Windows 11 Pro",
-   "estado": "disponible",
-   "precio": 2839900
-  },
-  {
    "id": "dahua-monitor-dhi-lm22-fhd-120-hz-22-ips",
    "categoria": "Monitores",
    "marca": "Dahua",
@@ -2689,7 +2473,7 @@
    "marca": "LG",
    "nombre": "Monitor 27U411B-B 27\" Full HD 144 Hz",
    "estado": "disponible",
-   "precio": 459900
+   "precio": 479900
   },
   {
    "id": "lg-monitor-22-22mr410",
@@ -2762,14 +2546,6 @@
    "nombre": "Impresora Multifuncional G3180 Duplex",
    "estado": "disponible",
    "precio": 729900
-  },
-  {
-   "id": "lenovo-tablet-tab-tb311xu-sim-4g-lte-android-14-memoria-ram-4gb-almacenamiento-128gb-pantalla-10-1",
-   "categoria": "Portátiles",
-   "marca": "Lenovo",
-   "nombre": "Tablet TAB TB311XU SIM 4G LTE Android 14 Memoria RAM 4GB Almacenamiento 128GB Pantalla 10.1\"",
-   "estado": "disponible",
-   "precio": 789900
   },
   {
    "id": "generico-proyector-portable-hy350-l018-blanco-4k-800-lumens-wi-fi-bluetooth-android-13-200-control-adicional",
@@ -4169,7 +3945,7 @@
    "marca": "TP-Link",
    "nombre": "Cámara IP Tapo C100 FHD",
    "estado": "disponible",
-   "precio": 86900
+   "precio": 93900
   },
   {
    "id": "tp-link-camara-ip-tapo-c200",
@@ -4177,7 +3953,7 @@
    "marca": "TP-Link",
    "nombre": "Cámara IP Tapo C200",
    "estado": "disponible",
-   "precio": 96900
+   "precio": 84900
   },
   {
    "id": "tp-link-camara-ip-tapo-c210-2k",
@@ -4225,7 +4001,7 @@
    "marca": "TP-Link",
    "nombre": "Cámara IP Tapo C500 Exterior 360°",
    "estado": "disponible",
-   "precio": 179900
+   "precio": 169900
   },
   {
    "id": "tp-link-camara-ip-tapo-c320s-exterior",
@@ -4361,7 +4137,7 @@
    "marca": "TP-Link",
    "nombre": "Router Archer C64 AC1200 4 Antenas Dual Band 5 GHz 867MB",
    "estado": "disponible",
-   "precio": 129900
+   "precio": 149900
   },
   {
    "id": "tp-link-router-ax12-ax1500-dual-band-wi-fi-6",
@@ -4746,6 +4522,118 @@
    "nombre": "Rollo de Papel Térmico 80 mm",
    "estado": "disponible",
    "precio": 4800
+  },
+  {
+   "id": "msi-cyborg-core-7-240h-16gb-ddr5-512gb-ssd-rtx-5060-8gb-15-6-fhd-144hz",
+   "categoria": "Portátiles",
+   "marca": "MSI",
+   "nombre": "Cyborg Core 7 240H 16GB DDR5 512GB SSD RTX 5060 8GB 15.6\" FHD 144Hz",
+   "estado": "disponible",
+   "precio": 4989900
+  },
+  {
+   "id": "msi-cyborg-core-7-240h-16gb-ddr5-1tb-ssd-rtx-5060-8gb-15-6-fhd-144hz",
+   "categoria": "Portátiles",
+   "marca": "MSI",
+   "nombre": "Cyborg Core 7 240H 16GB DDR5 1TB SSD RTX 5060 8GB 15.6\" FHD 144Hz",
+   "estado": "disponible",
+   "precio": 5209900
+  },
+  {
+   "id": "msi-crosshair-core-i7-14650hx-16gb-ddr5-512gb-ssd-rtx-5070-8gb-16-qhd-240hz",
+   "categoria": "Portátiles",
+   "marca": "MSI",
+   "nombre": "Crosshair Core i7 14650HX 16GB DDR5 512GB SSD RTX 5070 8GB 16\" QHD+ 240Hz",
+   "estado": "disponible",
+   "precio": 6109900
+  },
+  {
+   "id": "msi-crosshair-core-i7-14650hx-16gb-ddr5-1tb-ssd-rtx-5070-8gb-16-qhd-240hz",
+   "categoria": "Portátiles",
+   "marca": "MSI",
+   "nombre": "Crosshair Core i7 14650HX 16GB DDR5 1TB SSD RTX 5070 8GB 16\" QHD+ 240Hz",
+   "estado": "disponible",
+   "precio": 6329900
+  },
+  {
+   "id": "msi-crosshair-core-i9-14900hx-16gb-ddr5-512gb-ssd-rtx-5070-8gb-16-qhd-240hz",
+   "categoria": "Portátiles",
+   "marca": "MSI",
+   "nombre": "Crosshair Core i9 14900HX 16GB DDR5 512GB SSD RTX 5070 8GB 16\" QHD+ 240Hz",
+   "estado": "disponible",
+   "precio": 6779900
+  },
+  {
+   "id": "msi-crosshair-core-i9-14900hx-16gb-ddr5-1tb-ssd-rtx-5070-8gb-16-qhd-240hz",
+   "categoria": "Portátiles",
+   "marca": "MSI",
+   "nombre": "Crosshair Core i9 14900HX 16GB DDR5 1TB SSD RTX 5070 8GB 16\" QHD+ 240Hz",
+   "estado": "disponible",
+   "precio": 6999900
+  },
+  {
+   "id": "msi-raider-max-core-ultra-9-290hx-32gb-ddr5-1tb-ssd-rtx-5080-16gb-16-2k-oled-240hz",
+   "categoria": "Portátiles",
+   "marca": "MSI",
+   "nombre": "Raider Max Core Ultra 9 290HX 32GB DDR5 1TB SSD RTX 5080 16GB 16\" 2K OLED 240Hz",
+   "estado": "disponible",
+   "precio": 12779900
+  },
+  {
+   "id": "lenovo-ideapad-ryzen-5-7520-16gb-ddr5-512gb-ssd-15-6-fhd",
+   "categoria": "Portátiles",
+   "marca": "Lenovo",
+   "nombre": "IdeaPad Ryzen 5 7520 16GB DDR5 512GB SSD 15.6\" FHD",
+   "estado": "disponible",
+   "precio": 1859900
+  },
+  {
+   "id": "lenovo-legion-ryzen-9-9955hx3d-32gb-ddr5-1tb-ssd-rtx-5080-16gb-16-wqxga-oled-240hz",
+   "categoria": "Portátiles",
+   "marca": "Lenovo",
+   "nombre": "Legion Ryzen 9 9955HX3D 32GB DDR5 1TB SSD RTX 5080 16GB 16\" WQXGA OLED 240Hz",
+   "estado": "disponible",
+   "precio": 16109900
+  },
+  {
+   "id": "lenovo-legion-ryzen-9-9955hx3d-64gb-ddr5-2tb-ssd-rtx-5080-16gb-16-wqxga-oled-240hz",
+   "categoria": "Portátiles",
+   "marca": "Lenovo",
+   "nombre": "Legion Ryzen 9 9955HX3D 64GB DDR5 2TB SSD RTX 5080 16GB 16\" WQXGA OLED 240Hz",
+   "estado": "disponible",
+   "precio": 17779900
+  },
+  {
+   "id": "dell-inspiron-ryzen-7-7730u-16gb-ddr4-512gb-ssd-15-6-fhd-tactil",
+   "categoria": "Portátiles",
+   "marca": "Dell",
+   "nombre": "Inspiron Ryzen 7 7730U 16GB DDR4 512GB SSD 15.6\" FHD táctil",
+   "estado": "disponible",
+   "precio": 2209900
+  },
+  {
+   "id": "acer-nitro-v15-core-i7-13620h-16gb-ddr4-512gb-ssd-rtx-5060-6gb-15-6-fhd-165hz",
+   "categoria": "Portátiles",
+   "marca": "Acer",
+   "nombre": "Nitro V15 Core i7 13620H 16GB DDR4 512GB SSD RTX 5060 6GB 15.6\" FHD 165Hz",
+   "estado": "disponible",
+   "precio": 4889900
+  },
+  {
+   "id": "gigabyte-gaming-a16-core-i7-13620h-16gb-ddr5-1tb-ssd-rtx-5060-8gb-16-fhd-144hz",
+   "categoria": "Portátiles",
+   "marca": "Gigabyte",
+   "nombre": "Gaming A16 Core i7 13620H 16GB DDR5 1TB SSD RTX 5060 8GB 16\" FHD+ 144Hz",
+   "estado": "disponible",
+   "precio": 4999900
+  },
+  {
+   "id": "hp-omen-16-core-ultra-9-285h-16gb-ddr5-1tb-ssd-rtx-5070-6gb-16-wqxga-240hz",
+   "categoria": "Portátiles",
+   "marca": "HP",
+   "nombre": "Omen 16 Core Ultra 9 285H 16GB DDR5 1TB SSD RTX 5070 6GB 16\" WQXGA 240Hz",
+   "estado": "disponible",
+   "precio": 7999900
   }
  ]
 }
