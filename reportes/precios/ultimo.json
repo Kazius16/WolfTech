@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-07",
+ "fecha": "2026-12-14",
  "nota": "Precios públicos de wolftech.com.co (sin costos). Lo usa la revisión semanal de precios.",
  "total": 579,
  "productos": [
@@ -1241,7 +1241,7 @@
    "marca": "Kingston",
    "nombre": "NV3 1TB 6000MB/s GEN4",
    "estado": "disponible",
-   "precio": 869900
+   "precio": 719900
   },
   {
    "id": "samsung-2tb-7000-mb-s-gen4-sin-caja",
@@ -1473,7 +1473,7 @@
    "marca": "Logitech",
    "nombre": "Cámara Web C920S Pro Full HD",
    "estado": "disponible",
-   "precio": 299900
+   "precio": 289900
   },
   {
    "id": "logitech-camara-web-brio-4k-magnetica",
@@ -1681,7 +1681,7 @@
    "marca": "Logitech",
    "nombre": "Teclado Inalámbrico K380 2 Negro",
    "estado": "disponible",
-   "precio": 169900
+   "precio": 159900
   },
   {
    "id": "logitech-teclado-inalambrico-k400-touch",
@@ -1953,7 +1953,7 @@
    "marca": "Logitech",
    "nombre": "Mouse Inalámbrico G305",
    "estado": "disponible",
-   "precio": 149900
+   "precio": 169900
   },
   {
    "id": "logitech-mouse-inalambrico-g305-azul",
@@ -2089,7 +2089,7 @@
    "marca": "Logitech",
    "nombre": "Micrófono Yeti ORB",
    "estado": "disponible",
-   "precio": 179900
+   "precio": 209900
   },
   {
    "id": "logitech-microfono-yeti-blu",
@@ -2105,7 +2105,7 @@
    "marca": "Logitech",
    "nombre": "Micrófono Yeti GX",
    "estado": "disponible",
-   "precio": 469900
+   "precio": 509900
   },
   {
    "id": "logitech-adaptador-receptor-de-audio-bluetooth-rca-a-3-5-mm",
@@ -4145,7 +4145,7 @@
    "marca": "TP-Link",
    "nombre": "Router AX12 AX1500 Dual Band WI-FI 6",
    "estado": "disponible",
-   "precio": 159900
+   "precio": 149900
   },
   {
    "id": "tp-link-router-wi-fi-malla-deco-e4-1-pack",
@@ -4585,7 +4585,7 @@
    "marca": "Lenovo",
    "nombre": "IdeaPad Ryzen 5 7520 16GB DDR5 512GB SSD 15.6\" FHD",
    "estado": "disponible",
-   "precio": 1859900
+   "precio": 1949900
   },
   {
    "id": "lenovo-legion-ryzen-9-9955hx3d-32gb-ddr5-1tb-ssd-rtx-5080-16gb-16-wqxga-oled-240hz",
@@ -4593,7 +4593,7 @@
    "marca": "Lenovo",
    "nombre": "Legion Ryzen 9 9955HX3D 32GB DDR5 1TB SSD RTX 5080 16GB 16\" WQXGA OLED 240Hz",
    "estado": "disponible",
-   "precio": 16109900
+   "precio": 18419900
   },
   {
    "id": "lenovo-legion-ryzen-9-9955hx3d-64gb-ddr5-2tb-ssd-rtx-5080-16gb-16-wqxga-oled-240hz",
