@@ -1,93 +1,21 @@
 {
- "fecha": "2026-12-06",
+ "fecha": "2026-12-13",
  "productos": [
   {
-   "id": "tp-link-camara-ip-tapo-c100-fhd",
-   "nombre": "TP-Link Cámara IP Tapo C100 FHD",
-   "nuestro": 86900,
-   "mercado": 97000,
-   "ref": "Falabella (jm camaras de seguridad) $97.000",
-   "url": "https://www.falabella.com.co/falabella-co/product/127083869/CAMARA-DE-SEGURIDAD-TP-LINK-TAPO-C100-WIFI-1080P/127083870"
+   "id": "lenovo-legion-ryzen-9-9955hx3d-32gb-ddr5-1tb-ssd-rtx-5080-16gb-16-wqxga-oled-240hz",
+   "nombre": "Lenovo Legion Ryzen 9 9955HX3D 32GB DDR5 1TB SSD RTX 5080 16GB 16\" WQXGA OLED 240Hz",
+   "nuestro": 16109900,
+   "mercado": 18999070,
+   "ref": "Alkosto $18.999.070",
+   "url": "https://www.alkosto.com/computador-portatil-gamer-lenovo-legion-7-pro-16-amd-r9/p/199272949602"
   },
   {
-   "id": "tp-link-camara-ip-tapo-c200",
-   "nombre": "TP-Link Cámara IP Tapo C200",
-   "nuestro": 96900,
-   "mercado": 87900,
-   "ref": "Falabella (Tecnoplaza) $87.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/132064824/Camara-De-Seguridad-Tp-link-Tapo-C200-Wifi-Dia-noche-Full-Hd"
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c210-2k",
-   "nombre": "TP-Link Cámara IP Tapo C210 2K",
-   "nuestro": 92900,
-   "mercado": 95900,
-   "ref": "Falabella (Tecnoplaza) $95.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/122852601/Tp-link-Tapo-C210-Camara-De-Seguridad-360%C2%BA-Wifi-2k-Dia-noche"
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c500-exterior-360",
-   "nombre": "TP-Link Cámara IP Tapo C500 Exterior 360°",
-   "nuestro": 179900,
-   "mercado": 179000,
-   "ref": "Falabella (center system) $179.000",
-   "url": "https://www.falabella.com.co/falabella-co/product/155954353/camara-tapo-c500-inteligente-wi-fi-de-vigilancia-360/155954354"
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c320s-exterior",
-   "nombre": "TP-Link Cámara IP Tapo C320S Exterior",
-   "nuestro": 199900,
-   "mercado": 189900,
-   "ref": "Falabella (tecnomarket.ink) $189.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/125936649/Camara-Ip-Wifi-Exterior-2k-Tp-link-Tapo-C320ws-Night-Color"
-  },
-  {
-   "id": "tp-link-router-archer-c64-ac1200-4-antenas-dual-band-5-ghz-867mb",
-   "nombre": "TP-Link Router Archer C64 AC1200 4 Antenas Dual Band 5 GHz 867MB",
-   "nuestro": 129900,
-   "mercado": 159900,
-   "ref": "Alkosto $159.900",
-   "url": "https://www.alkosto.com/router-tp-link-wifi-5-4-antenas-doble-banda-ac1200-mbps/p/840030703218"
-  },
-  {
-   "id": "tp-link-router-wi-fi-malla-deco-e4-3-pack",
-   "nombre": "TP-Link Router Wi-Fi Malla Deco E4 3 Pack",
-   "nuestro": 379900,
-   "mercado": 399900,
-   "ref": "Ktronix $399.900",
-   "url": "https://www.ktronix.com/deco-t-plink-ac1200-e4-3-unidades/p/840030700170"
-  },
-  {
-   "id": "logitech-volante-timon-g29-ps3-ps4-ps5-pc",
-   "nombre": "Logitech Volante Timón G29 PS3 PS4 PS5 PC",
-   "nuestro": 1089900,
-   "mercado": 1049900,
-   "ref": "Falabella (Tecnoplaza) $1.049.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/124889804/Timon-Logitech-G29-Driving-Force-Pc-Ps3-Ps4-Ps5-Volante/124889805"
-  },
-  {
-   "id": "logitech-volante-timon-g923-trueforce-ps4-ps5-pc",
-   "nombre": "Logitech Volante Timón G923 Trueforce PS4 PS5 PC",
-   "nuestro": 1229900,
-   "mercado": 1269900,
-   "ref": "Falabella $1.269.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/22271821/Timon-Logitech-G923-para-PlayStation-y-PC/22271821"
-  },
-  {
-   "id": "logitech-diadema-gamer-g535",
-   "nombre": "Logitech Diadema Gamer G535",
-   "nuestro": 569900,
-   "mercado": 481900,
-   "ref": "Falabella (P&N Compustar) $481.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/121681440/Logitech-G535-Diadema-Gamer-Inalambrica-Lightspeed-Pcps5-981-000971/121681442"
-  },
-  {
-   "id": "logitech-camara-web-brio-100-full-hd-60-fps",
-   "nombre": "Logitech Cámara Web Brio 100 Full HD 60 FPS",
-   "nuestro": 159900,
-   "mercado": 168900,
-   "ref": "Falabella (Expocol) $168.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/136076347/Camara-Web-Logitech-BRIO-100-Full-HD-1080p-(Negro)/136076349"
+   "id": "lenovo-ideapad-ryzen-5-7520-16gb-ddr5-512gb-ssd-15-6-fhd",
+   "nombre": "Lenovo IdeaPad Ryzen 5 7520 16GB DDR5 512GB SSD 15.6\" FHD",
+   "nuestro": 1859900,
+   "mercado": 2019900,
+   "ref": "Falabella (Oklahoma Computadores) $2.019.900",
+   "url": "https://www.falabella.com.co/falabella-co/product/151981767/portatil-lenovo-ip-3-15amn8-r5-7520u-16gb-512ssd-15-6-azul"
   },
   {
    "id": "logitech-diadema-gamer-g335-black",
@@ -98,44 +26,100 @@
    "url": "https://www.alkosto.com/audifonos-diadema-logitech-g-alambrica-gaming-negra-pc/p/097855165459"
   },
   {
-   "id": "logitech-mouse-gamer-usb-g203-negro",
-   "nombre": "Logitech Mouse Gamer USB G203 Negro",
-   "nuestro": 78900,
-   "mercado": 79900,
-   "ref": "Alkosto $79.900",
-   "url": "https://www.alkosto.com/mouse-logitech-alambrico-lightsync-gaming-g203/p/097855155948"
+   "id": "logitech-mouse-inalambrico-g305",
+   "nombre": "Logitech Mouse Inalámbrico G305",
+   "nuestro": 149900,
+   "mercado": 179900,
+   "ref": "Ktronix $179.900",
+   "url": "https://www.ktronix.com/mouse-logitech-g-inalambrico-optico-gaming-g305-negro/p/097855137708"
   },
   {
-   "id": "logitech-mouse-gamer-usb-g502-hero",
-   "nombre": "Logitech Mouse Gamer USB G502 Hero",
-   "nuestro": 239900,
-   "mercado": 249900,
-   "ref": "Alkosto $249.900",
-   "url": "https://www.alkosto.com/mouse-logitech-g-alambrico-gaming-hero-g502-negro/p/097855141996"
+   "id": "logitech-mouse-mx-master-4-grafito",
+   "nombre": "Logitech Mouse MX Master 4 Grafito",
+   "nuestro": 539900,
+   "mercado": 559900,
+   "ref": "Ktronix $559.900",
+   "url": "https://www.ktronix.com/mouse-logitech-mx-master-4-inalambrico-performance/p/097855207548"
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c320s-exterior",
+   "nombre": "TP-Link Cámara IP Tapo C320S Exterior",
+   "nuestro": 199900,
+   "mercado": 164900,
+   "ref": "Falabella (29 Com SAS) $164.900",
+   "url": "https://www.falabella.com.co/falabella-co/shop/camara-tp-link"
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c310-exterior-2k",
+   "nombre": "TP-Link Cámara IP Tapo C310 Exterior 2K",
+   "nuestro": 149900,
+   "mercado": 156000,
+   "ref": "Falabella (Ap Computadores) $156.000",
+   "url": "https://www.falabella.com.co/falabella-co/shop/camara-tp-link"
+  },
+  {
+   "id": "tp-link-router-ax12-ax1500-dual-band-wi-fi-6",
+   "nombre": "TP-Link Router AX12 AX1500 Dual Band WI-FI 6",
+   "nuestro": 159900,
+   "mercado": 159900,
+   "ref": "Falabella (tecnomarket.ink) $159.900",
+   "url": "https://www.falabella.com.co/falabella-co/product/154938938/router-wifi-tp-link-archer-ax12-wi-fi-6-ax1500-4-antenas"
+  },
+  {
+   "id": "logitech-microfono-yeti-orb",
+   "nombre": "Logitech Micrófono Yeti ORB",
+   "nuestro": 179900,
+   "mercado": 219900,
+   "ref": "Falabella (Tecnoplaza) $219.900",
+   "url": "https://www.falabella.com.co/falabella-co/category/CATG33334/Microfonos?f.product.brandName=logitech"
+  },
+  {
+   "id": "logitech-microfono-yeti-gx",
+   "nombre": "Logitech Micrófono Yeti GX",
+   "nuestro": 469900,
+   "mercado": 529900,
+   "ref": "Falabella (Tecnoplaza) $529.900",
+   "url": "https://www.falabella.com.co/falabella-co/category/CATG33334/Microfonos?f.product.brandName=logitech"
+  },
+  {
+   "id": "logitech-camara-web-c920s-pro-full-hd",
+   "nombre": "Logitech Cámara Web C920S Pro Full HD",
+   "nuestro": 299900,
+   "mercado": 299900,
+   "ref": "Falabella (Tecnoplaza) $299.900",
+   "url": "https://www.falabella.com.co/falabella-co/shop/camara-logitech-c920"
+  },
+  {
+   "id": "logitech-combo-teclado-y-mouse-inalambrico-mk270",
+   "nombre": "Logitech Combo Teclado y Mouse Inalámbrico MK270",
+   "nuestro": 129900,
+   "mercado": 119900,
+   "ref": "Ktronix $119.900",
+   "url": "https://www.ktronix.com/combo-logitech-inalambrico-multimedia-teclado-mouse-mk270/p/097855088857"
+  },
+  {
+   "id": "logitech-teclado-inalambrico-k380-2-negro",
+   "nombre": "Logitech Teclado Inalámbrico K380 2 Negro",
+   "nuestro": 169900,
+   "mercado": 169900,
+   "ref": "Ktronix $169.900",
+   "url": "https://www.ktronix.com/tecl-log-inal-bluet-k380s-ng/p/097855186201"
   },
   {
    "id": "lg-monitor-27u411b-b-27-full-hd-144-hz",
    "nombre": "LG Monitor 27U411B-B 27\" Full HD 144 Hz",
-   "nuestro": 459900,
+   "nuestro": 479900,
    "mercado": 499900,
    "ref": "Alkosto $499.900",
    "url": "https://www.alkosto.com/monitor-lg-27-pulgadas-27u411b-fhd-plano-negro/p/8806096833681"
   },
   {
-   "id": "lenovo-legion-ryzen-9-9955hx3d-rtx-5080-16gb-32gb-ddr5-1tb-16-oled-240hz",
-   "nombre": "Lenovo Legion · Ryzen 9 9955HX3D · RTX 5080 16GB · 32GB DDR5 · 1TB · 16\" OLED 240Hz",
-   "nuestro": 18419900,
-   "mercado": 18999070,
-   "ref": "Alkosto $18.999.070",
-   "url": "https://www.alkosto.com/computador-portatil-gamer-lenovo-legion-7-pro-16-amd-r9/p/199272949602"
-  },
-  {
-   "id": "lenovo-ideapad-slim-315iru8-intel-ci3-1315u-ram-8gb-ssd-512gb-15-6",
-   "nombre": "Lenovo Ideapad Slim 315IRU8 Intel CI3 1315U RAM 8GB SSD 512GB 15.6",
-   "nuestro": 1559900,
-   "mercado": 1499990,
-   "ref": "Falabella (compumarket.bga) $1.499.990",
-   "url": "https://www.falabella.com.co/falabella-co/product/152364307/portatil-lenovo-ideapad-slim-3-intel-core-i3-1315u-ssd-512gb-ram-8gb-fhd-15-6"
+   "id": "kingston-nv3-1tb-6000mb-s-gen4",
+   "nombre": "Kingston NV3 1TB 6000MB/s GEN4",
+   "nuestro": 869900,
+   "mercado": 679900,
+   "ref": "Falabella (all for all) $679.900",
+   "url": "https://www.falabella.com.co/falabella-co/product/152249982/disco-solido-sdd-m-2-1tb-kingston-pcie-4-0-nv3-color-azul"
   },
   {
    "id": "crucial-1tb-bx500-sata-3-540-mb-s",
@@ -146,28 +130,12 @@
    "url": "https://www.falabella.com.co/falabella-co/product/124164852/Disco-solido-ssd-crucial-bx500-1tb-sata-2.5"
   },
   {
-   "id": "apple-neo-a18-pro-8gb-256gb-13",
-   "nombre": "Apple Neo A18 Pro 8GB 256GB 13\"",
-   "nuestro": 2939900,
-   "mercado": 2599010,
-   "ref": "Alkosto $2.599.010",
-   "url": "https://www.alkosto.com/macbook-neo-chip-a18-pro-cpu-6-nucleos-gpu-5-nucleos-ram/p/195950852622"
-  },
-  {
-   "id": "gigabyte-gaming-a16-i7-13620h-rtx-5060-8gb-16gb-ddr5-1tb-16-144hz",
-   "nombre": "Gigabyte Gaming A16 · i7-13620H · RTX 5060 8GB · 16GB DDR5 · 1TB · 16\" 144Hz",
-   "nuestro": 4899900,
-   "mercado": 4499900,
-   "ref": "Falabella (xit technology) $4.499.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/158757958/portatil-gamer-gigabyte-gaming-a16-core-i7-13620h-ram-16gb-ssd-1tb-rtx-5060-8gb"
-  },
-  {
-   "id": "kingston-nv3-1tb-6000mb-s-gen4",
-   "nombre": "Kingston NV3 1TB 6000MB/s GEN4",
-   "nuestro": 719900,
-   "mercado": 900000,
-   "ref": "Falabella (ingesoft) $900.000",
-   "url": "https://www.falabella.com.co/falabella-co/product/159113098/disco-ssd-kingston-nv3-1tb-nvme-m-2-gen4-pci-exp-6000mbs"
+   "id": "thermaltake-toughpower-gt-850w-80-plus-gold-full-modular-5-1-nativo",
+   "nombre": "Thermaltake Toughpower GT 850W 80 Plus Gold Full Modular 5.1 nativo",
+   "nuestro": 479900,
+   "mercado": 496402,
+   "ref": "Falabella (Hardsoft Technology) $496.402",
+   "url": "https://www.falabella.com.co/falabella-co/brand/THERMALTAKE"
   }
  ]
 }
