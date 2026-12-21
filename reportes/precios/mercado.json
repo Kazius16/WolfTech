@@ -1,21 +1,13 @@
 {
- "fecha": "2026-12-13",
+ "fecha": "2026-12-20",
  "productos": [
   {
    "id": "lenovo-legion-ryzen-9-9955hx3d-32gb-ddr5-1tb-ssd-rtx-5080-16gb-16-wqxga-oled-240hz",
    "nombre": "Lenovo Legion Ryzen 9 9955HX3D 32GB DDR5 1TB SSD RTX 5080 16GB 16\" WQXGA OLED 240Hz",
-   "nuestro": 16109900,
+   "nuestro": 18419900,
    "mercado": 18999070,
-   "ref": "Alkosto $18.999.070",
-   "url": "https://www.alkosto.com/computador-portatil-gamer-lenovo-legion-7-pro-16-amd-r9/p/199272949602"
-  },
-  {
-   "id": "lenovo-ideapad-ryzen-5-7520-16gb-ddr5-512gb-ssd-15-6-fhd",
-   "nombre": "Lenovo IdeaPad Ryzen 5 7520 16GB DDR5 512GB SSD 15.6\" FHD",
-   "nuestro": 1859900,
-   "mercado": 2019900,
-   "ref": "Falabella (Oklahoma Computadores) $2.019.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/151981767/portatil-lenovo-ip-3-15amn8-r5-7520u-16gb-512ssd-15-6-azul"
+   "ref": "Ktronix $18.999.070",
+   "url": "https://www.ktronix.com/computador-portatil-gamer-lenovo-legion-7-pro-16-amd-r9/p/199272949602"
   },
   {
    "id": "logitech-diadema-gamer-g335-black",
@@ -23,71 +15,7 @@
    "nuestro": 229900,
    "mercado": 189900,
    "ref": "Alkosto $189.900",
-   "url": "https://www.alkosto.com/audifonos-diadema-logitech-g-alambrica-gaming-negra-pc/p/097855165459"
-  },
-  {
-   "id": "logitech-mouse-inalambrico-g305",
-   "nombre": "Logitech Mouse Inalámbrico G305",
-   "nuestro": 149900,
-   "mercado": 179900,
-   "ref": "Ktronix $179.900",
-   "url": "https://www.ktronix.com/mouse-logitech-g-inalambrico-optico-gaming-g305-negro/p/097855137708"
-  },
-  {
-   "id": "logitech-mouse-mx-master-4-grafito",
-   "nombre": "Logitech Mouse MX Master 4 Grafito",
-   "nuestro": 539900,
-   "mercado": 559900,
-   "ref": "Ktronix $559.900",
-   "url": "https://www.ktronix.com/mouse-logitech-mx-master-4-inalambrico-performance/p/097855207548"
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c320s-exterior",
-   "nombre": "TP-Link Cámara IP Tapo C320S Exterior",
-   "nuestro": 199900,
-   "mercado": 164900,
-   "ref": "Falabella (29 Com SAS) $164.900",
-   "url": "https://www.falabella.com.co/falabella-co/shop/camara-tp-link"
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c310-exterior-2k",
-   "nombre": "TP-Link Cámara IP Tapo C310 Exterior 2K",
-   "nuestro": 149900,
-   "mercado": 156000,
-   "ref": "Falabella (Ap Computadores) $156.000",
-   "url": "https://www.falabella.com.co/falabella-co/shop/camara-tp-link"
-  },
-  {
-   "id": "tp-link-router-ax12-ax1500-dual-band-wi-fi-6",
-   "nombre": "TP-Link Router AX12 AX1500 Dual Band WI-FI 6",
-   "nuestro": 159900,
-   "mercado": 159900,
-   "ref": "Falabella (tecnomarket.ink) $159.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/154938938/router-wifi-tp-link-archer-ax12-wi-fi-6-ax1500-4-antenas"
-  },
-  {
-   "id": "logitech-microfono-yeti-orb",
-   "nombre": "Logitech Micrófono Yeti ORB",
-   "nuestro": 179900,
-   "mercado": 219900,
-   "ref": "Falabella (Tecnoplaza) $219.900",
-   "url": "https://www.falabella.com.co/falabella-co/category/CATG33334/Microfonos?f.product.brandName=logitech"
-  },
-  {
-   "id": "logitech-microfono-yeti-gx",
-   "nombre": "Logitech Micrófono Yeti GX",
-   "nuestro": 469900,
-   "mercado": 529900,
-   "ref": "Falabella (Tecnoplaza) $529.900",
-   "url": "https://www.falabella.com.co/falabella-co/category/CATG33334/Microfonos?f.product.brandName=logitech"
-  },
-  {
-   "id": "logitech-camara-web-c920s-pro-full-hd",
-   "nombre": "Logitech Cámara Web C920S Pro Full HD",
-   "nuestro": 299900,
-   "mercado": 299900,
-   "ref": "Falabella (Tecnoplaza) $299.900",
-   "url": "https://www.falabella.com.co/falabella-co/shop/camara-logitech-c920"
+   "url": "https://www.alkosto.com/diad-log-g-alam-pc-con-g335-ng/p/097855165459"
   },
   {
    "id": "logitech-combo-teclado-y-mouse-inalambrico-mk270",
@@ -98,36 +26,100 @@
    "url": "https://www.ktronix.com/combo-logitech-inalambrico-multimedia-teclado-mouse-mk270/p/097855088857"
   },
   {
-   "id": "logitech-teclado-inalambrico-k380-2-negro",
-   "nombre": "Logitech Teclado Inalámbrico K380 2 Negro",
-   "nuestro": 169900,
-   "mercado": 169900,
-   "ref": "Ktronix $169.900",
-   "url": "https://www.ktronix.com/tecl-log-inal-bluet-k380s-ng/p/097855186201"
+   "id": "logitech-volante-timon-g29-ps3-ps4-ps5-pc",
+   "nombre": "Logitech Volante Timón G29 PS3 PS4 PS5 PC",
+   "nuestro": 1009900,
+   "mercado": 1049900,
+   "ref": "Falabella (Tecnoplaza) $1.049.900",
+   "url": "https://www.falabella.com.co/falabella-co/product/124889804/Timon-Logitech-G29-Driving-Force-Pc-Ps3-Ps4-Ps5-Volante/124889805"
   },
   {
-   "id": "lg-monitor-27u411b-b-27-full-hd-144-hz",
-   "nombre": "LG Monitor 27U411B-B 27\" Full HD 144 Hz",
-   "nuestro": 479900,
-   "mercado": 499900,
-   "ref": "Alkosto $499.900",
-   "url": "https://www.alkosto.com/monitor-lg-27-pulgadas-27u411b-fhd-plano-negro/p/8806096833681"
+   "id": "tp-link-camara-ip-tapo-c320s-exterior",
+   "nombre": "TP-Link Cámara IP Tapo C320S Exterior",
+   "nuestro": 199900,
+   "mercado": 229900,
+   "ref": "Alkosto $229.900",
+   "url": "https://www.alkosto.com/camara-seguridad-exterior-tp-link-tapo-c320ws-vision-dia/p/840030707032"
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c200",
+   "nombre": "TP-Link Cámara IP Tapo C200",
+   "nuestro": 84900,
+   "mercado": 99900,
+   "ref": "Ktronix $99.900",
+   "url": "https://www.ktronix.com/camara-tapo-c200-1080p-panoramica-til/p/845973088095"
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c210-2k",
+   "nombre": "TP-Link Cámara IP Tapo C210 2K",
+   "nuestro": 92900,
+   "mercado": 123900,
+   "ref": "Ktronix $123.900",
+   "url": "https://www.ktronix.com/camara-seguridad-interior-tp-link-tapo-c210-vision-dia/p/840030702778"
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c500-exterior-360",
+   "nombre": "TP-Link Cámara IP Tapo C500 Exterior 360°",
+   "nuestro": 169900,
+   "mercado": 219900,
+   "ref": "Ktronix $219.900",
+   "url": "https://www.ktronix.com/camara-seguridad-exterior-tp-link-tapo-c500-vision-dia/p/840030705861"
+  },
+  {
+   "id": "tp-link-router-wi-fi-malla-deco-e4-3-pack",
+   "nombre": "TP-Link Router Wi-Fi Malla Deco E4 3 Pack",
+   "nuestro": 379900,
+   "mercado": 399900,
+   "ref": "Ktronix $399.900",
+   "url": "https://www.ktronix.com/deco-t-plink-ac1200-e4-3-unidades/p/840030700170"
+  },
+  {
+   "id": "tp-link-router-archer-c64-ac1200-4-antenas-dual-band-5-ghz-867mb",
+   "nombre": "TP-Link Router Archer C64 AC1200 4 Antenas Dual Band 5 GHz 867MB",
+   "nuestro": 149900,
+   "mercado": 135900,
+   "ref": "Falabella $135.900",
+   "url": "https://www.falabella.com.co/falabella-co/product/73227973"
+  },
+  {
+   "id": "ezviz-camara-ip-wi-fi-h8c-360-2k-3mp-2-4-ghz-exterior",
+   "nombre": "Ezviz Cámara IP Wi-Fi H8C 360° 2K 3MP 2,4 GHz Exterior",
+   "nuestro": 229900,
+   "mercado": 239900,
+   "ref": "Alkosto $239.900",
+   "url": "https://www.alkosto.com/camara-seguridad-exterior-ezviz-h8c-2k-wifi-pan-tilt-con/p/6941545632131"
   },
   {
    "id": "kingston-nv3-1tb-6000mb-s-gen4",
    "nombre": "Kingston NV3 1TB 6000MB/s GEN4",
-   "nuestro": 869900,
-   "mercado": 679900,
-   "ref": "Falabella (all for all) $679.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/152249982/disco-solido-sdd-m-2-1tb-kingston-pcie-4-0-nv3-color-azul"
+   "nuestro": 719900,
+   "mercado": 639900,
+   "ref": "Falabella (All For All) $639.900",
+   "url": "https://www.falabella.com.co/falabella-co/category/cat50486/Almacenamiento?f.product.brandName=kingston"
   },
   {
    "id": "crucial-1tb-bx500-sata-3-540-mb-s",
    "nombre": "Crucial 1TB BX500 SATA 3 (540 MB/s)",
    "nuestro": 639900,
-   "mercado": 669900,
-   "ref": "Falabella (lapto partes) $669.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/124164852/Disco-solido-ssd-crucial-bx500-1tb-sata-2.5"
+   "mercado": 655900,
+   "ref": "Falabella (lapto partes) $655.900",
+   "url": "https://www.falabella.com.co/falabella-co/product/124164056/Disco-solido-ssd-crucial-bx500-1tb-negro-y-adaptador/124164057"
+  },
+  {
+   "id": "lg-monitor-27u411b-b-27-full-hd-144-hz",
+   "nombre": "LG Monitor 27U411B-B 27\" Full HD 144 Hz",
+   "nuestro": 479900,
+   "mercado": 449900,
+   "ref": "Falabella (Tecnoplaza) $449.900",
+   "url": "https://www.falabella.com.co/falabella-co/seller/TECNOPLAZA%20COLOMBIA%20SAS"
+  },
+  {
+   "id": "lg-monitor-24u411a-b-24-full-hd-144-hz",
+   "nombre": "LG Monitor 24U411A-B 24\" Full HD 144 Hz",
+   "nuestro": 379900,
+   "mercado": 389900,
+   "ref": "Falabella (ts online) $389.900",
+   "url": "https://www.falabella.com.co/falabella-co/product/160399653/monitor-lg-24-ips-120hz-tecnologia-amd-freesync-24u411-full-hd/160399657"
   },
   {
    "id": "thermaltake-toughpower-gt-850w-80-plus-gold-full-modular-5-1-nativo",
