@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-21",
  "nota": "Precios públicos de wolftech.com.co (sin costos). Lo usa la revisión semanal de precios.",
  "total": 579,
  "productos": [
@@ -801,7 +801,7 @@
    "marca": "Crucial",
    "nombre": "1TB BX500 SATA 3 (540 MB/s)",
    "estado": "disponible",
-   "precio": 639900
+   "precio": 629900
   },
   {
    "id": "amd-ryzen-5-5600xt",
@@ -2465,7 +2465,7 @@
    "marca": "LG",
    "nombre": "Monitor 24U411A-B 24\" Full HD 144 Hz",
    "estado": "disponible",
-   "precio": 379900
+   "precio": 369900
   },
   {
    "id": "lg-monitor-27u411b-b-27-full-hd-144-hz",
@@ -2473,7 +2473,7 @@
    "marca": "LG",
    "nombre": "Monitor 27U411B-B 27\" Full HD 144 Hz",
    "estado": "disponible",
-   "precio": 479900
+   "precio": 499900
   },
   {
    "id": "lg-monitor-22-22mr410",
@@ -3953,7 +3953,7 @@
    "marca": "TP-Link",
    "nombre": "Cámara IP Tapo C200",
    "estado": "disponible",
-   "precio": 84900
+   "precio": 96900
   },
   {
    "id": "tp-link-camara-ip-tapo-c210-2k",
@@ -3961,7 +3961,7 @@
    "marca": "TP-Link",
    "nombre": "Cámara IP Tapo C210 2K",
    "estado": "disponible",
-   "precio": 92900
+   "precio": 119900
   },
   {
    "id": "tp-link-camara-wi-fi-tapo-c220-2k-qhd-4mp",
@@ -4001,7 +4001,7 @@
    "marca": "TP-Link",
    "nombre": "Cámara IP Tapo C500 Exterior 360°",
    "estado": "disponible",
-   "precio": 169900
+   "precio": 209900
   },
   {
    "id": "tp-link-camara-ip-tapo-c320s-exterior",
@@ -4009,7 +4009,7 @@
    "marca": "TP-Link",
    "nombre": "Cámara IP Tapo C320S Exterior",
    "estado": "disponible",
-   "precio": 199900
+   "precio": 219900
   },
   {
    "id": "tp-link-camara-ip-tapo-c402-recargable-180-dias",
@@ -4137,7 +4137,7 @@
    "marca": "TP-Link",
    "nombre": "Router Archer C64 AC1200 4 Antenas Dual Band 5 GHz 867MB",
    "estado": "disponible",
-   "precio": 149900
+   "precio": 129900
   },
   {
    "id": "tp-link-router-ax12-ax1500-dual-band-wi-fi-6",

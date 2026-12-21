@@ -1,26 +1,19 @@
 {
- "fecha": "2026-12-14",
- "semana": "2026-12-13",
+ "fecha": "2026-12-21",
+ "semana": "2026-12-20",
  "cuenta": {
-  "sube": 5,
-  "no_compite": 4,
   "igual": 5,
+  "no_compite": 4,
+  "sube": 4,
   "baja": 3
  },
  "resultado": [
   {
    "id": "lenovo-legion-ryzen-9-9955hx3d-32gb-ddr5-1tb-ssd-rtx-5080-16gb-16-wqxga-oled-240hz",
    "ahora": 18419900,
-   "antes": 16109900,
-   "accion": "sube",
+   "antes": 18419900,
+   "accion": "igual",
    "mercado": 18999070
-  },
-  {
-   "id": "lenovo-ideapad-ryzen-5-7520-16gb-ddr5-512gb-ssd-15-6-fhd",
-   "ahora": 1949900,
-   "antes": 1859900,
-   "accion": "sube",
-   "mercado": 2019900
   },
   {
    "id": "logitech-diadema-gamer-g335-black",
@@ -30,62 +23,6 @@
    "mercado": 189900
   },
   {
-   "id": "logitech-mouse-inalambrico-g305",
-   "ahora": 169900,
-   "antes": 149900,
-   "accion": "sube",
-   "mercado": 179900
-  },
-  {
-   "id": "logitech-mouse-mx-master-4-grafito",
-   "ahora": 539900,
-   "antes": 539900,
-   "accion": "igual",
-   "mercado": 559900
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c320s-exterior",
-   "ahora": 199900,
-   "antes": 199900,
-   "accion": "no_compite",
-   "mercado": 164900
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c310-exterior-2k",
-   "ahora": 149900,
-   "antes": 149900,
-   "accion": "igual",
-   "mercado": 156000
-  },
-  {
-   "id": "tp-link-router-ax12-ax1500-dual-band-wi-fi-6",
-   "ahora": 149900,
-   "antes": 159900,
-   "accion": "baja",
-   "mercado": 159900
-  },
-  {
-   "id": "logitech-microfono-yeti-orb",
-   "ahora": 209900,
-   "antes": 179900,
-   "accion": "sube",
-   "mercado": 219900
-  },
-  {
-   "id": "logitech-microfono-yeti-gx",
-   "ahora": 509900,
-   "antes": 469900,
-   "accion": "sube",
-   "mercado": 529900
-  },
-  {
-   "id": "logitech-camara-web-c920s-pro-full-hd",
-   "ahora": 289900,
-   "antes": 299900,
-   "accion": "baja",
-   "mercado": 299900
-  },
-  {
    "id": "logitech-combo-teclado-y-mouse-inalambrico-mk270",
    "ahora": 129900,
    "antes": 129900,
@@ -93,32 +30,88 @@
    "mercado": 119900
   },
   {
-   "id": "logitech-teclado-inalambrico-k380-2-negro",
-   "ahora": 159900,
-   "antes": 169900,
-   "accion": "baja",
-   "mercado": 169900
+   "id": "logitech-volante-timon-g29-ps3-ps4-ps5-pc",
+   "ahora": 1009900,
+   "antes": 1009900,
+   "accion": "igual",
+   "mercado": 1049900
   },
   {
-   "id": "lg-monitor-27u411b-b-27-full-hd-144-hz",
-   "ahora": 479900,
-   "antes": 479900,
+   "id": "tp-link-camara-ip-tapo-c320s-exterior",
+   "ahora": 219900,
+   "antes": 199900,
+   "accion": "sube",
+   "mercado": 229900
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c200",
+   "ahora": 96900,
+   "antes": 84900,
+   "accion": "sube",
+   "mercado": 99900
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c210-2k",
+   "ahora": 119900,
+   "antes": 92900,
+   "accion": "sube",
+   "mercado": 123900
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c500-exterior-360",
+   "ahora": 209900,
+   "antes": 169900,
+   "accion": "sube",
+   "mercado": 219900
+  },
+  {
+   "id": "tp-link-router-wi-fi-malla-deco-e4-3-pack",
+   "ahora": 379900,
+   "antes": 379900,
    "accion": "igual",
-   "mercado": 499900
+   "mercado": 399900
+  },
+  {
+   "id": "tp-link-router-archer-c64-ac1200-4-antenas-dual-band-5-ghz-867mb",
+   "ahora": 129900,
+   "antes": 149900,
+   "accion": "baja",
+   "mercado": 135900
+  },
+  {
+   "id": "ezviz-camara-ip-wi-fi-h8c-360-2k-3mp-2-4-ghz-exterior",
+   "ahora": 229900,
+   "antes": 229900,
+   "accion": "igual",
+   "mercado": 239900
   },
   {
    "id": "kingston-nv3-1tb-6000mb-s-gen4",
    "ahora": 719900,
-   "antes": 869900,
+   "antes": 719900,
    "accion": "no_compite",
-   "mercado": 679900
+   "mercado": 639900
   },
   {
    "id": "crucial-1tb-bx500-sata-3-540-mb-s",
-   "ahora": 639900,
+   "ahora": 629900,
    "antes": 639900,
-   "accion": "igual",
-   "mercado": 669900
+   "accion": "baja",
+   "mercado": 655900
+  },
+  {
+   "id": "lg-monitor-27u411b-b-27-full-hd-144-hz",
+   "ahora": 499900,
+   "antes": 479900,
+   "accion": "no_compite",
+   "mercado": 449900
+  },
+  {
+   "id": "lg-monitor-24u411a-b-24-full-hd-144-hz",
+   "ahora": 369900,
+   "antes": 379900,
+   "accion": "baja",
+   "mercado": 389900
   },
   {
    "id": "thermaltake-toughpower-gt-850w-80-plus-gold-full-modular-5-1-nativo",
