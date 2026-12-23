@@ -41,7 +41,7 @@ export function Responsable() {
     <dl className="ficha">
       <dt>Responsable</dt><dd>{TIENDA.titular ? `${TIENDA.titular}, nombre comercial ${TIENDA.marca}` : TIENDA.marca}</dd>
       {TIENDA.documento ? <><dt>Identificación</dt><dd>{TIENDA.documento}</dd></> : null}
-      <dt>Dirección</dt><dd>{TIENDA.direccion}, {TIENDA.ciudad}, Colombia</dd>
+      <dt>Ubicación</dt><dd>{TIENDA.direccion ? `${TIENDA.direccion}, ` : ''}{TIENDA.ciudad}, Colombia</dd>
       <dt>Correo</dt><dd><a href={`mailto:${TIENDA.correo}`}>{TIENDA.correo}</a></dd>
       <dt>WhatsApp</dt><dd>{telefonoBonito()}</dd>
     </dl>

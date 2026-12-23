@@ -19,7 +19,7 @@ export default function Nosotros() {
       }} />
 
       <h2>Quién está detrás</h2>
-      <p>WolfTech es un negocio familiar de Envigado. El titular es <strong>{TIENDA.titular}</strong> ({TIENDA.documento}), con domicilio en {TIENDA.direccion}, {TIENDA.ciudad}. Cada pedido lo atiende una persona del equipo, no un bot.</p>
+      <p>WolfTech es un negocio familiar de Envigado. Cada pedido lo atiende una persona del equipo, no un bot.</p>
 
       <h2>Cómo trabajamos</h2>
       <p>No guardamos bodega propia: trabajamos con distribuidores mayoristas de Medellín. Eso nos deja tener cientos de referencias sin subir los precios para pagar inventario. A cambio, somos claros con el proceso:</p>
