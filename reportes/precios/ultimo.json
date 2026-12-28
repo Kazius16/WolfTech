@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-21",
+ "fecha": "2026-12-28",
  "nota": "Precios públicos de wolftech.com.co (sin costos). Lo usa la revisión semanal de precios.",
  "total": 579,
  "productos": [
@@ -1457,7 +1457,7 @@
    "marca": "Logitech",
    "nombre": "Cámara Web C270",
    "estado": "disponible",
-   "precio": 81900
+   "precio": 86900
   },
   {
    "id": "logitech-camara-web-brio-100-full-hd-60-fps",
@@ -1473,7 +1473,7 @@
    "marca": "Logitech",
    "nombre": "Cámara Web C920S Pro Full HD",
    "estado": "disponible",
-   "precio": 289900
+   "precio": 379900
   },
   {
    "id": "logitech-camara-web-brio-4k-magnetica",
@@ -1529,7 +1529,7 @@
    "marca": "Logitech",
    "nombre": "Combo Teclado y Mouse Inalámbrico MK235",
    "estado": "disponible",
-   "precio": 94900
+   "precio": 99900
   },
   {
    "id": "logitech-combo-teclado-y-mouse-inalambrico-mk270",
@@ -1937,7 +1937,7 @@
    "marca": "Logitech",
    "nombre": "Mouse Gamer USB G203 Negro",
    "estado": "disponible",
-   "precio": 78900
+   "precio": 87900
   },
   {
    "id": "logitech-mouse-inalambrico-g305-blanco-white",
@@ -2033,7 +2033,7 @@
    "marca": "Logitech",
    "nombre": "Volante Timón G923 Trueforce PS4 PS5 PC",
    "estado": "disponible",
-   "precio": 1229900
+   "precio": 1179900
   },
   {
    "id": "logitech-volante-timon-g923-trueforce-xbox-pc",
@@ -2473,7 +2473,7 @@
    "marca": "LG",
    "nombre": "Monitor 27U411B-B 27\" Full HD 144 Hz",
    "estado": "disponible",
-   "precio": 499900
+   "precio": 479900
   },
   {
    "id": "lg-monitor-22-22mr410",
@@ -3945,7 +3945,7 @@
    "marca": "TP-Link",
    "nombre": "Cámara IP Tapo C100 FHD",
    "estado": "disponible",
-   "precio": 93900
+   "precio": 76900
   },
   {
    "id": "tp-link-camara-ip-tapo-c200",
@@ -4585,7 +4585,7 @@
    "marca": "Lenovo",
    "nombre": "IdeaPad Ryzen 5 7520 16GB DDR5 512GB SSD 15.6\" FHD",
    "estado": "disponible",
-   "precio": 1949900
+   "precio": 1979900
   },
   {
    "id": "lenovo-legion-ryzen-9-9955hx3d-32gb-ddr5-1tb-ssd-rtx-5080-16gb-16-wqxga-oled-240hz",
