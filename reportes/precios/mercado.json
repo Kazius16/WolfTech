@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2026-12-27",
  "productos": [
   {
    "id": "lenovo-legion-ryzen-9-9955hx3d-32gb-ddr5-1tb-ssd-rtx-5080-16gb-16-wqxga-oled-240hz",
@@ -10,60 +10,20 @@
    "url": "https://www.ktronix.com/computador-portatil-gamer-lenovo-legion-7-pro-16-amd-r9/p/199272949602"
   },
   {
-   "id": "logitech-diadema-gamer-g335-black",
-   "nombre": "Logitech Diadema Gamer G335 Black",
-   "nuestro": 229900,
-   "mercado": 189900,
-   "ref": "Alkosto $189.900",
-   "url": "https://www.alkosto.com/diad-log-g-alam-pc-con-g335-ng/p/097855165459"
+   "id": "lenovo-ideapad-ryzen-5-7520-16gb-ddr5-512gb-ssd-15-6-fhd",
+   "nombre": "Lenovo IdeaPad Ryzen 5 7520 16GB DDR5 512GB SSD 15.6\" FHD",
+   "nuestro": 1949900,
+   "mercado": 2049900,
+   "ref": "Falabella (Oklahoma Computadores) $2.049.900",
+   "url": "https://www.falabella.com.co/falabella-co/product/151981767/portatil-lenovo-ip-3-15amn8-r5-7520u-16gb-512ssd-15-6-azul"
   },
   {
-   "id": "logitech-combo-teclado-y-mouse-inalambrico-mk270",
-   "nombre": "Logitech Combo Teclado y Mouse Inalámbrico MK270",
-   "nuestro": 129900,
-   "mercado": 119900,
-   "ref": "Ktronix $119.900",
-   "url": "https://www.ktronix.com/combo-logitech-inalambrico-multimedia-teclado-mouse-mk270/p/097855088857"
-  },
-  {
-   "id": "logitech-volante-timon-g29-ps3-ps4-ps5-pc",
-   "nombre": "Logitech Volante Timón G29 PS3 PS4 PS5 PC",
-   "nuestro": 1009900,
-   "mercado": 1049900,
-   "ref": "Falabella (Tecnoplaza) $1.049.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/124889804/Timon-Logitech-G29-Driving-Force-Pc-Ps3-Ps4-Ps5-Volante/124889805"
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c320s-exterior",
-   "nombre": "TP-Link Cámara IP Tapo C320S Exterior",
-   "nuestro": 199900,
-   "mercado": 229900,
-   "ref": "Alkosto $229.900",
-   "url": "https://www.alkosto.com/camara-seguridad-exterior-tp-link-tapo-c320ws-vision-dia/p/840030707032"
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c200",
-   "nombre": "TP-Link Cámara IP Tapo C200",
-   "nuestro": 84900,
-   "mercado": 99900,
-   "ref": "Ktronix $99.900",
-   "url": "https://www.ktronix.com/camara-tapo-c200-1080p-panoramica-til/p/845973088095"
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c210-2k",
-   "nombre": "TP-Link Cámara IP Tapo C210 2K",
-   "nuestro": 92900,
-   "mercado": 123900,
-   "ref": "Ktronix $123.900",
-   "url": "https://www.ktronix.com/camara-seguridad-interior-tp-link-tapo-c210-vision-dia/p/840030702778"
-  },
-  {
-   "id": "tp-link-camara-ip-tapo-c500-exterior-360",
-   "nombre": "TP-Link Cámara IP Tapo C500 Exterior 360°",
-   "nuestro": 169900,
-   "mercado": 219900,
-   "ref": "Ktronix $219.900",
-   "url": "https://www.ktronix.com/camara-seguridad-exterior-tp-link-tapo-c500-vision-dia/p/840030705861"
+   "id": "lg-monitor-27u411b-b-27-full-hd-144-hz",
+   "nombre": "LG Monitor 27U411B-B 27\" Full HD 144 Hz",
+   "nuestro": 499900,
+   "mercado": 499900,
+   "ref": "Ktronix $499.900",
+   "url": "https://www.ktronix.com/monitor-lg-27-pulgadas-27u411b-fhd-plano-negro/p/8806096833681"
   },
   {
    "id": "tp-link-router-wi-fi-malla-deco-e4-3-pack",
@@ -76,50 +36,10 @@
   {
    "id": "tp-link-router-archer-c64-ac1200-4-antenas-dual-band-5-ghz-867mb",
    "nombre": "TP-Link Router Archer C64 AC1200 4 Antenas Dual Band 5 GHz 867MB",
-   "nuestro": 149900,
-   "mercado": 135900,
-   "ref": "Falabella $135.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/73227973"
-  },
-  {
-   "id": "ezviz-camara-ip-wi-fi-h8c-360-2k-3mp-2-4-ghz-exterior",
-   "nombre": "Ezviz Cámara IP Wi-Fi H8C 360° 2K 3MP 2,4 GHz Exterior",
-   "nuestro": 229900,
-   "mercado": 239900,
-   "ref": "Alkosto $239.900",
-   "url": "https://www.alkosto.com/camara-seguridad-exterior-ezviz-h8c-2k-wifi-pan-tilt-con/p/6941545632131"
-  },
-  {
-   "id": "kingston-nv3-1tb-6000mb-s-gen4",
-   "nombre": "Kingston NV3 1TB 6000MB/s GEN4",
-   "nuestro": 719900,
-   "mercado": 639900,
-   "ref": "Falabella (All For All) $639.900",
-   "url": "https://www.falabella.com.co/falabella-co/category/cat50486/Almacenamiento?f.product.brandName=kingston"
-  },
-  {
-   "id": "crucial-1tb-bx500-sata-3-540-mb-s",
-   "nombre": "Crucial 1TB BX500 SATA 3 (540 MB/s)",
-   "nuestro": 639900,
-   "mercado": 655900,
-   "ref": "Falabella (lapto partes) $655.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/124164056/Disco-solido-ssd-crucial-bx500-1tb-negro-y-adaptador/124164057"
-  },
-  {
-   "id": "lg-monitor-27u411b-b-27-full-hd-144-hz",
-   "nombre": "LG Monitor 27U411B-B 27\" Full HD 144 Hz",
-   "nuestro": 479900,
-   "mercado": 449900,
-   "ref": "Falabella (Tecnoplaza) $449.900",
-   "url": "https://www.falabella.com.co/falabella-co/seller/TECNOPLAZA%20COLOMBIA%20SAS"
-  },
-  {
-   "id": "lg-monitor-24u411a-b-24-full-hd-144-hz",
-   "nombre": "LG Monitor 24U411A-B 24\" Full HD 144 Hz",
-   "nuestro": 379900,
-   "mercado": 389900,
-   "ref": "Falabella (ts online) $389.900",
-   "url": "https://www.falabella.com.co/falabella-co/product/160399653/monitor-lg-24-ips-120hz-tecnologia-amd-freesync-24u411-full-hd/160399657"
+   "nuestro": 129900,
+   "mercado": 139900,
+   "ref": "Alkosto $139.900",
+   "url": "https://www.alkosto.com/router-tp-link-wifi-5-4-antenas-doble-banda-ac1200-mbps/p/840030703218"
   },
   {
    "id": "thermaltake-toughpower-gt-850w-80-plus-gold-full-modular-5-1-nativo",
@@ -128,6 +48,174 @@
    "mercado": 496402,
    "ref": "Falabella (Hardsoft Technology) $496.402",
    "url": "https://www.falabella.com.co/falabella-co/brand/THERMALTAKE"
+  },
+  {
+   "id": "logitech-diadema-gamer-g335-black",
+   "nombre": "Logitech Diadema Gamer G335 Black",
+   "nuestro": 229900,
+   "mercado": 169900,
+   "ref": "Ktronix $169.900",
+   "url": "https://www.ktronix.com/audifonos-diadema-logitech-g-alambrica-gaming-negra-pc/p/097855165459"
+  },
+  {
+   "id": "logitech-mouse-inalambrico-g305",
+   "nombre": "Logitech Mouse Inalámbrico G305",
+   "nuestro": 169900,
+   "mercado": 179900,
+   "ref": "Ktronix $179.900",
+   "url": "https://www.ktronix.com/mouse-logitech-g-inalambrico-optico-gaming-g305-negro/p/097855137708"
+  },
+  {
+   "id": "logitech-mouse-gamer-usb-g502-hero",
+   "nombre": "Logitech Mouse Gamer USB G502 Hero",
+   "nuestro": 239900,
+   "mercado": 189900,
+   "ref": "Falabella (Tecnoplaza) $189.900",
+   "url": "https://www.falabella.com.co/falabella-co/product/123451155/Mouse-Gamer-Logitech-G502-Hero-Rgb-Programable"
+  },
+  {
+   "id": "logitech-mouse-gamer-usb-g203-negro",
+   "nombre": "Logitech Mouse Gamer USB G203 Negro",
+   "nuestro": 78900,
+   "mercado": 74900,
+   "ref": "Alkosto $74.900",
+   "url": "https://www.alkosto.com/mouse-logg-alam-g203-gaming-ng/p/097855155948"
+  },
+  {
+   "id": "logitech-teclado-gamer-g213-usb",
+   "nombre": "Logitech Teclado Gamer G213 USB",
+   "nuestro": 229900,
+   "mercado": 239900,
+   "ref": "Ktronix $239.900",
+   "url": "https://www.ktronix.com/teclado-logitech-alambrico-gaming-g213-negro/p/097855123046"
+  },
+  {
+   "id": "logitech-volante-timon-g29-ps3-ps4-ps5-pc",
+   "nombre": "Logitech Volante Timón G29 PS3 PS4 PS5 PC",
+   "nuestro": 1009900,
+   "mercado": 1049900,
+   "ref": "Falabella (Tecnoplaza) $1.049.900",
+   "url": "https://www.falabella.com.co/falabella-co/product/124889804/Timon-Logitech-G29-Driving-Force-Pc-Ps3-Ps4-Ps5-Volante/124889805"
+  },
+  {
+   "id": "logitech-volante-timon-g923-trueforce-ps4-ps5-pc",
+   "nombre": "Logitech Volante Timón G923 Trueforce PS4 PS5 PC",
+   "nuestro": 1229900,
+   "mercado": 1199900,
+   "ref": "Ktronix $1.199.900",
+   "url": "https://www.ktronix.com/timon-pedales-logitech-g-pc-ps4-ps5-gaming-g923/p/097855146687"
+  },
+  {
+   "id": "logitech-palanca-compatible-g29-g920-g923-ps4-ps5",
+   "nombre": "Logitech Palanca Compatible G29 G920 G923 PS4 PS5",
+   "nuestro": 259900,
+   "mercado": 249900,
+   "ref": "Ktronix $249.900",
+   "url": "https://www.ktronix.com/palanca-cambio-log-g920-g29/p/097855112859"
+  },
+  {
+   "id": "logitech-combo-teclado-y-mouse-inalambrico-mk270",
+   "nombre": "Logitech Combo Teclado y Mouse Inalámbrico MK270",
+   "nuestro": 129900,
+   "mercado": 119900,
+   "ref": "Alkosto $119.900",
+   "url": "https://www.alkosto.com/combo-logitech-inalambrico-multimedia-teclado-mouse-mk270/p/097855088857"
+  },
+  {
+   "id": "logitech-combo-teclado-y-mouse-inalambrico-mk235",
+   "nombre": "Logitech Combo Teclado y Mouse Inalámbrico MK235",
+   "nuestro": 94900,
+   "mercado": 109900,
+   "ref": "Alkosto $109.900",
+   "url": "https://www.alkosto.com/combo-logitech-inalambrico-multimedia-teclado-mouse-mk235/p/097855120199"
+  },
+  {
+   "id": "logitech-teclado-inalambrico-k380-2-negro",
+   "nombre": "Logitech Teclado Inalámbrico K380 2 Negro",
+   "nuestro": 159900,
+   "mercado": 169900,
+   "ref": "Alkosto $169.900",
+   "url": "https://www.alkosto.com/teclado-logitech-inalambrico-bluetooth-k380s-negro/p/097855186201"
+  },
+  {
+   "id": "logitech-mouse-mx-master-4-grafito",
+   "nombre": "Logitech Mouse MX Master 4 Grafito",
+   "nuestro": 539900,
+   "mercado": 559900,
+   "ref": "Ktronix $559.900",
+   "url": "https://www.ktronix.com/mouse-logitech-mx-master-4-inalambrico-performance/p/097855207548"
+  },
+  {
+   "id": "logitech-camara-web-c920s-pro-full-hd",
+   "nombre": "Logitech Cámara Web C920S Pro Full HD",
+   "nuestro": 289900,
+   "mercado": 399900,
+   "ref": "Alkosto $399.900",
+   "url": "https://www.alkosto.com/camara-web-logitech-hd-pro-c920s/p/097855145833"
+  },
+  {
+   "id": "logitech-camara-web-c270",
+   "nombre": "Logitech Cámara Web C270",
+   "nuestro": 81900,
+   "mercado": 89900,
+   "ref": "Alkosto $89.900",
+   "url": "https://www.alkosto.com/camara-web-logitech-c270/p/097855070739"
+  },
+  {
+   "id": "logitech-parlante-z407-bluetooth-bk",
+   "nombre": "Logitech Parlante Z407 Bluetooth BK",
+   "nuestro": 479900,
+   "mercado": 499900,
+   "ref": "Falabella (Tecnoplaza) $499.900",
+   "url": "https://www.falabella.com.co/falabella-co/product/136845237/Parlante-Logitech-Z407-2.1-Bluetooth-Control-Inalambrico"
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c200",
+   "nombre": "TP-Link Cámara IP Tapo C200",
+   "nuestro": 96900,
+   "mercado": 99900,
+   "ref": "Ktronix $99.900",
+   "url": "https://www.ktronix.com/camara-tapo-c200-1080p-panoramica-til/p/845973088095"
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c210-2k",
+   "nombre": "TP-Link Cámara IP Tapo C210 2K",
+   "nuestro": 119900,
+   "mercado": 123900,
+   "ref": "Ktronix $123.900",
+   "url": "https://www.ktronix.com/camara-seguridad-interior-tp-link-tapo-c210-vision-dia/p/840030702778"
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c500-exterior-360",
+   "nombre": "TP-Link Cámara IP Tapo C500 Exterior 360°",
+   "nuestro": 209900,
+   "mercado": 219900,
+   "ref": "Ktronix $219.900",
+   "url": "https://www.ktronix.com/camara-seguridad-exterior-tp-link-tapo-c500-vision-dia/p/840030705861"
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c310-exterior-2k",
+   "nombre": "TP-Link Cámara IP Tapo C310 Exterior 2K",
+   "nuestro": 149900,
+   "mercado": 159900,
+   "ref": "Falabella (tecnomarket.ink) $159.900",
+   "url": "https://www.falabella.com.co/falabella-co/product/125936555/Camara-Ip-Wifi-Exterior-Tp-link-Tapo-C310-Alarma-3mp-Audio"
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c100-fhd",
+   "nombre": "TP-Link Cámara IP Tapo C100 FHD",
+   "nuestro": 93900,
+   "mercado": 79900,
+   "ref": "Alkosto $79.900",
+   "url": "https://www.alkosto.com/camara-seguridad-interior-tp-link-tapo-c100-vision-dia/p/840030700507"
+  },
+  {
+   "id": "tp-link-camara-ip-tapo-c320s-exterior",
+   "nombre": "TP-Link Cámara IP Tapo C320S Exterior",
+   "nuestro": 219900,
+   "mercado": 229900,
+   "ref": "Alkosto $229.900",
+   "url": "https://www.alkosto.com/camara-seguridad-exterior-tp-link-tapo-c320ws-vision-dia/p/840030707032"
   }
  ]
 }
